@@ -2,6 +2,11 @@
 
 ## List of changes
 
+5/6/2019 
+* each user can be assigned an accountID and a contactID - these 2 parameters are passed to each Mashup automatically
+* added parameters for cobrowse url and token
+* updated PegaHelper.js to use the latest code - removed the included version of Jquery - added support for ProActive chat
+
 5/3/2019 
 * added support for extra parameters for each Mashup - the list of extra param is a comma separated list - for example param1=value1,param2=value2  - the extra parameter can be specified for each mashup configuration.
 * added allow="geolocation" to the inner iframe - per https://sites.google.com/a/chromium.org/dev/Home/chromium-security/deprecating-permissions-in-cross-origin-iframes
