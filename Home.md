@@ -2,6 +2,11 @@
 
 ## List of changes
 
+5/8/2019 
+* added ability to pass 'username' or 'pega_userid' as url parameter to the index page - this will automatically login the user and go to the account page.
+* fixed couple of issues with the commercial bank account page related to loading the todo list
+
+
 5/6/2019 
 * each user can be assigned an accountID and a contactID - these 2 parameters are passed to each Mashup automatically
 * added parameters for cobrowse url and token
