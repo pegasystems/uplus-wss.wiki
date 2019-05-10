@@ -2,6 +2,12 @@
 
 ## List of changes
 
+5/9/2019 
+* renamed health consumer as health payer
+* add support for offers through Pega Marketing - provide url and port number under settings - note that the Pega Marketing instance must run on https. For the account offer, the accountID is passed as the subcriberID to the API. Offer name for each page can be changed in settings - home page for phone also supports offer
+* provide ability to support Pega Chat through phone
+* improve upgrade logic for old config files so that the system is fully functional after upgrading an old file
+
 5/8/2019 
 * added ability to pass 'username' or 'pega_userid' as url parameter to the index page - this will automatically login the user and go to the account page.
 * fixed couple of issues with the commercial bank account page related to loading the todo list
@@ -19,6 +25,7 @@
 * added ability to hide the bill pay (see setting under the 'Bill Pay' tab) 
 
 ## Known limitations
-* Support for Pega Marketing recommendation is not yet implemented
+* Clicking on the offer link opens the static offer page - this needs to be updated to use a Mashup
 * Ability to open a full mashup from the todo list of issues not supported
+* accountID and contactID are not passed to Pega Chat after successful login
 
