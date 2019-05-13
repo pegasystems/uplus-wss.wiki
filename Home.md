@@ -2,6 +2,11 @@
 
 ## List of changes
 
+5/10/2019
+* Updated all the translations and images for Comms and Insurance
+* Fix iframe width for the Pega Chat modal on a mobile to be only 300px. Height is left unchanged (should be fine on most mobile devices)
+* Added keyrates widget for commercial bank
+
 5/9/2019 
 * renamed health consumer as health payer
 * add support for offers through Pega Marketing - provide url and port number under settings - note that the Pega Marketing instance must run on https. For the account offer, the accountID is passed as the subcriberID to the API. Offer name for each page can be changed in settings - home page for phone also supports offer
