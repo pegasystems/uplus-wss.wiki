@@ -36,3 +36,4 @@
 * Clicking on the offer link opens the static offer page - this needs to be updated to use a Mashup. Need ability to set the Mashup details when receiving back an offer based on the offer parameter
 * Ability to open a full mashup from the todo list of issues not supported
 * Need ability to add custom parameters for user account that would be passed to Mashup and Pega Marketing
+* previous URL is not set when communicating to Pega Marketing - as such the current offer is currently always the same.
