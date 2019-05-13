@@ -2,6 +2,9 @@
 
 ## List of changes
 
+5/13/2019
+* Force a reload of PegaChat during login and logout - when logged in - the ContactId, AccountID and username will now be sent to Pega Chat - on logout, these parameters are cleared.
+
 5/10/2019
 * Updated all the translations and images for Comms and Insurance
 * Fix iframe width for the Pega Chat modal on a mobile to be only 300px. Height is left unchanged (should be fine on most mobile devices)
@@ -30,7 +33,6 @@
 * added ability to hide the bill pay (see setting under the 'Bill Pay' tab) 
 
 ## Known limitations
-* Clicking on the offer link opens the static offer page - this needs to be updated to use a Mashup
+* Clicking on the offer link opens the static offer page - this needs to be updated to use a Mashup. Need ability to set the Mashup details when receiving back an offer based on the offer parameter
 * Ability to open a full mashup from the todo list of issues not supported
-* accountID and contactID are not passed to Pega Chat after successful login
-
+* Need ability to add custom parameters for user account that would be passed to Mashup and Pega Marketing
