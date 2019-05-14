@@ -15,7 +15,7 @@
 
 5/9/2019 
 * renamed health consumer as health payer
-* add support for offers through Pega Marketing - provide url and port number under settings - note that the Pega Marketing instance must run on https. For the account offer, the accountID is passed as the subcriberID to the API. Offer name for each page can be changed in settings - home page for phone also supports offer
+* add support for offers through Pega Marketing - provide url and port number under settings - note that the Pega Marketing instance must run on https. For the account offer, the subcriberID is can be set under the user settings page and is passed to the API. Offer name for each page can be changed in settings - home page for phone also supports offer
 * provide ability to support Pega Chat through phone
 * improve upgrade logic for old config files so that the system is fully functional after upgrading an old file
 
@@ -38,5 +38,4 @@
 ## Known limitations
 * Clicking on the offer link opens the static offer page - this needs to be updated to use a Mashup. Need ability to set the Mashup details when receiving back an offer based on the offer parameter
 * Ability to open a full mashup from the todo list of issues not supported
-* Need ability to add custom parameters for user account that would be passed to Mashup and Pega Marketing
 * previous URL is not set when communicating to Pega Marketing - as such the current offer is currently always the same.
