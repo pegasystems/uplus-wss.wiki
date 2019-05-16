@@ -2,6 +2,13 @@
 
 ## List of changes
 
+5/16/2019
+* Updated the cash projections chart for commercial bank to be more aligned to the design
+
+5/15/2019
+* Updated health for payer with new images and text
+* Added support for Pega Marketing offer - the ClickThrough url is now used when clicking on the 'learn more' link. The ClickThrough url will retrieve the offer url from the Pega Marketing system. Because the main doc url needs to stay the same, the clickthrough url is run inside an iframe.
+
 5/14/2019
 * Added 2 new parameters under user settings: SubscriberID and extra params - the SubscriberID will be passed to Pega Marketing to get the offer - this avoid the issue where the accountID was used for both subscriberID and mashup parameter. the Extra params allows to add extra parameters related to this user that will be passed to any Mashup case.
 * Fix bug in user settings page where the username field was losing focus every time a character was typed
@@ -38,6 +45,5 @@
 * added ability to hide the bill pay (see setting under the 'Bill Pay' tab) 
 
 ## Known limitations
-* Clicking on the offer link opens the static offer page - this needs to be updated to use a Mashup. Need ability to set the Mashup details when receiving back an offer based on the offer parameter
 * Ability to open a full mashup from the todo list of issues not supported
 * previous URL is not set when communicating to Pega Marketing - as such the current offer is currently always the same.
