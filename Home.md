@@ -3,7 +3,13 @@
 ## List of changes
 
 5/16/2019
-* Updated the cash projections chart for commercial bank to be more aligned to the design
+* Updated the cash projections chart and the account table for commercial bank to be more aligned to the design
+* Added support for Knowledge Management - a need tab to set up the Mashup settings is present under the settings page - when configured, a "help" link will be displayed when logged in in the header
+* Updated the realtimecontainerscript JS to be in sync with Pega 8.3 - the updated version provide support for 'placement'. Updated the settings page and remove the MaxNumber of offers and instead replaced it by the placement and the click action. On click you can either do a top level navigation to open the offer (TopURL), open the url in a new browser tab or open it in a Mashup. Note that to get it work in a Mashup you need to make sure that the system is using https and is correctly configured for CORS.
+* Updated the offer page to also display the offers from the Pega Marketing- Added a new container type called "offer Page" under the settings page
+* Previous URL is now passed to the offer request - the previous url will use your objcase name for quicklinks or the offer name for an offer. it is set to index.html for the home page and account.html for the account page.
+* Few cosmetic improvements requested by the design team.
+
 
 5/15/2019
 * Updated health for payer with new images and text
@@ -46,4 +52,3 @@
 
 ## Known limitations
 * Ability to open a full mashup from the todo list of issues not supported
-* previous URL is not set when communicating to Pega Marketing - as such the current offer is currently always the same.
