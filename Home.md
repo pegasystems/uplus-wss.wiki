@@ -2,6 +2,12 @@
 
 ## List of changes
 
+5/20/2019
+* updated top level url when login to the account - support for the browser back button and refresh on the account page
+* extra parameters set on the user settings are now passed to the Pega Chat iframe on login
+* fixed issue with Pega Chat not correctly passing the accountID and contactID the first time
+* added API to pass the intent to the Pega Marketing system
+
 5/17/2019
 * added ability to deep link into a quicklink page using the parameter 'quicklinkclass' which maps to the objclass in your quicklinks. For example to open a case type, you can do index.html?pega_userid=foo&quicklinkclass="Work-Test"
 * Fixed issue where previousPage was cleared when clicking on the U+ logo
