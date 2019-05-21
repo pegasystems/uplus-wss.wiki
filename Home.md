@@ -7,6 +7,7 @@
 * extra parameters set on the user settings are now passed to the Pega Chat iframe on login
 * fixed issue with Pega Chat not correctly passing the accountID and contactID the first time
 * added API to pass the intent to the Pega Marketing system
+* Login button added on the home page on a phone form factor - offer is updated automatically after login using the CustomerID
 
 5/17/2019
 * added ability to deep link into a quicklink page using the parameter 'quicklinkclass' which maps to the objclass in your quicklinks. For example to open a case type, you can do index.html?pega_userid=foo&quicklinkclass="Work-Test"
