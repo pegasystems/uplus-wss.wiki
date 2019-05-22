@@ -5,7 +5,7 @@
 5/21/2019
 * added support for Offer action which is the action available in the OTB offer.html page. clicking on the button will now open a Mashup that can be configured in the settings page under the 'Offer action' tab
 * moved support for 'pegaMashupNavigateBack' into the MainHeader so that it can be called from any pages like quicklinks or offers (before it was only support in the Account page).
-* Fix regression introduced where the zoom of 0.8 was also applied on mobile phone. Fix centering of the uplus logo in the header. 
+* Fixed regression introduced where the zoom of 0.8 was also applied on mobile phone. Fix centering of the uplus logo in the header. 
 
 5/20/2019
 * updated top level url when login to the account - support for the browser back button and refresh on the account page
