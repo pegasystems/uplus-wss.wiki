@@ -5,6 +5,8 @@
 5/22/2019
 * added support for parameter 'isDeepLink=true' when using a deep link like 'index.html?pega_userid=test&quicklinkclass=foo'. The isDeepLink parameter is send as true for all Mashup configuration sent for the session; that includes the todo list or any quicklinks. The parameter is not sent when the user is not logged in through a deeplink. The deeplink state is reset on logout.
 * pegaMashupNavigateBack should now work correctly on a mobile phone as well as the pegaMashupSetIntent api
+* fixed issue with the height of the Knowledge Management iframe so that it takes the full height available
+* Removed the hardcoded width of 570px set on the iframe created when using a clickThroughURL from Pega Marketing.
 
 5/21/2019
 * added support for Offer action which is the action available in the OTB offer.html page. clicking on the button will now open a Mashup that can be configured in the settings page under the 'Offer action' tab
