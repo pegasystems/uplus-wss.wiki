@@ -8,6 +8,10 @@
 * Expose the bill amount in the Account balance through the user settings - you can now update the value from your config file instead of being hardcoded
 * Update the geolocation allow attribute to allow any hosts
 
+5/24/2019
+* Several optimizations on how Mashup is loaded - After these changes, the pzIncludeMashupScripts is now only loaded and shared across all the different Mashup pages and the Pega Chat. This avoids conflict issues between Pega Chat and Mashup and improved the load time of Mashup.
+* Fixed issue on IphoneXR where the header for settings was not visible
+
 5/23/2019
 * added support for Pega Marketing Hero placement
 * couple of cosmetic changes for text and images
