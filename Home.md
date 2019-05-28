@@ -2,6 +2,12 @@
 
 ## List of changes
 
+5/28/2019
+* URL parameters passed to the offer.html will be passed directly to the Mashup configured in the Offer Action settings
+* Clicking on Knowledge Management 'Help' link will reload the mashup - Note that any internal state stored in the requestor of the Pega platform will be persisted
+* Expose the bill amount in the Account balance through the user settings - you can now update the value from your config file instead of being hardcoded
+* Update the geolocation allow attribute to allow any hosts
+
 5/23/2019
 * added support for Pega Marketing Hero placement
 * couple of cosmetic changes for text and images
