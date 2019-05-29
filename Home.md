@@ -2,6 +2,15 @@
 
 ## List of changes
 
+5/29/2019
+* Expose ability to open a KM article using postMessage. This function will be used by Pega Chat to open the KM article directly into the uplus application using a similar function as
+
+var showKMArticle = function(articleID) {
+  strDomainsWhiteList.split(",").forEach(function(url) {
+     top.postMessage({action: "showkmarticle", articleid: articleID }, url);
+  });
+};
+
 5/28/2019
 * URL parameters passed to the offer.html will be passed directly to the Mashup configured in the Offer Action settings
 * Clicking on Knowledge Management 'Help' link will reload the mashup - Note that any internal state stored in the requestor of the Pega platform will be persisted
