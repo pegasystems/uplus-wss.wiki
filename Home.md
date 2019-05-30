@@ -3,7 +3,9 @@
 ## List of changes
 
 5/29/2019
-* Expose ability to open a KM article using postMessage. This function will be used by Pega Chat to open the KM article directly into the uplus application using a similar function as
+* Exposed ability to replace the image header of the home page as the Hero placement instead of inserting an image overlay on top of the header - this behavior is configurable through the Pega Marketing settings page
+* Exposed the AI overlay for the Pega Marketing offer - this can be turned on through the Pega Marketing settings page
+* Exposed ability to open a KM article using postMessage. This function will be used by Pega Chat to open the KM article directly into the uplus application using a similar function as
 
 ```
 var showKMArticle = function(articleID) {
