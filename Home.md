@@ -2,6 +2,12 @@
 
 ## List of changes
 
+5/31/2019
+* added the new page for retail bank - https://pegasystems.github.io/uplus-wss/retail_bank/category.html
+
+5/30/2019
+* Fix couple of issues with rendering the different pages on an Ipad
+
 5/29/2019
 * Exposed ability to replace the image header of the home page as the Hero placement instead of inserting an image overlay on top of the header - this behavior is configurable through the Pega Marketing settings page
 * Exposed the AI overlay for the Pega Marketing offer - this can be turned on through the Pega Marketing settings page
