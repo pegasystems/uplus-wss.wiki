@@ -1,6 +1,7 @@
 # Uplus WSS static pages
 
-## List of changes
+## List of changes includes in uplus-wss 1.0.0
+see distribution https://github.com/pegasystems/uplus-wss/releases/tag/1.0.0
 
 6/12/2019
 * Added new option under “todo” called ‘hide account details' - As such the main tile in the account page can only be used to show the todo mashup - all the other components can be turned off (bill pay, account details and recent activity) through the settings configuration
