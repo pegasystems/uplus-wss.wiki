@@ -2,6 +2,9 @@
 
 ## List of changes
 
+6/12/2019
+* Added new option under “todo” called ‘hide account details' - As such the main tile in the account page can only be used to show the todo mashup - all the other components can be turned off (bill pay, account details and recent activity) through the settings configuration
+
 5/31/2019
 * added the new page for retail bank - https://pegasystems.github.io/uplus-wss/retail_bank/category.html
 * KMHelp mashup requestor will be closed when user logs out of the application. 
