@@ -112,5 +112,7 @@ var showKMArticle = function(articleID) {
 * added ability to hide the recent activities (see setting under the 'ToDo' tab) 
 * added ability to hide the bill pay (see setting under the 'Bill Pay' tab) 
 
-## Known limitations
+## Known limitations / missing features
 * Ability to open a full mashup from the todo list of issues not supported
+* Ability to reset chat conversation on logout
+* Ability to expand chat on initial load of the portal
