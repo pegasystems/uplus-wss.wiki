@@ -4,8 +4,8 @@
 * Added support for proactive chat. Upgraded the JS helper and CSS for chat to support the ability to send an o
 ffer through chat proactively. A Mashup UI could send the following payload to the top document to 
 
-Format of example message:
-`
+Format of the proactive chat message:
+```
 {
     'command': 'ProactiveChat',
     'payload': {
@@ -14,7 +14,8 @@ Format of example message:
         'metadata': {},
         'style': 'left:30%;top:70%;'
     }
-}`
+}
+```
 
 4 new API available available in the Pega app through the Clarity Theme:
 * pegaMashupProactiveChatOffer(queueName, metaData)
