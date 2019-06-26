@@ -1,6 +1,28 @@
 # Uplus WSS static pages
 
-## List of changes includes in uplus-wss 1.0.0
+6/26/2019
+* Added support for proactive chat. Upgraded the JS helper and CSS for chat to support the ability to send an o
+ffer through chat proactively. A Mashup UI could send the following payload to the top document to 
+
+Format of example message:
+`
+{
+    'command': 'ProactiveChat',
+    'payload': {
+        'action': 'offer|accept|decline|setStyles',
+        'queue': 'QUEUE_NAME',
+        'metadata': {},
+        'style': 'left:30%;top:70%;'
+    }
+}`
+
+4 new API available available in the Pega app through the Clarity Theme:
+* pegaMashupProactiveChatOffer(queueName, metaData)
+* pegaMashupProactiveChatSetStyles(styles)
+* pegaMashupProactiveChatAccept()
+* pegaMashupProactiveChatDecline()
+
+## List of changes included in uplus-wss 1.0.0 delivered on 6/12/2019
 see distribution https://github.com/pegasystems/uplus-wss/releases/tag/1.0.0
 
 6/12/2019
