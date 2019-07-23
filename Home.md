@@ -1,6 +1,8 @@
 # Uplus WSS static pages
 
 7/23/2019
+* Changed how pegaMashupNavigateBack works on mobile - it will now go back to the home page instead of the quicklink page
+
 * Fixed issue with quicklink on mobile - Now when using the quicklink, the mashup will be shown immediately instead of the home screen
 
 * Provided the ability to pass extra parameters through a quicklink. The extra params are passed as is to the Mashup iframe. For example, if you use index.html?pega_userid=foo&quicklinkclass=Work-Test&param1=value1&param2=value2 then the Mashup for the quicklink will receive the parameters param1 and param2.
