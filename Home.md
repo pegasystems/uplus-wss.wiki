@@ -1,5 +1,8 @@
 # Uplus WSS static pages
 
+7/23/2019
+* Added ability to hide a quicklink from the account page - go to the settings 'QuickLinks' page and check the checkbox 'Hide from account page' to hide it from the account. The quicklink can still be accessed through the shortcut url using index.html?pega_userid=foo&quicklinkclass=Work-Test 
+
 6/26/2019
 * Added support for proactive chat. Upgraded the JS helper and CSS for chat to support the ability to send an o
 ffer through chat proactively. A Mashup UI could send the following payload to the top document to 
