@@ -143,7 +143,6 @@ var showKMArticle = function(articleID) {
 
 5/3/2019 
 * added support for extra parameters for each Mashup - the list of extra param is a comma separated list - for example param1=value1,param2=value2  - the extra parameter can be specified for each mashup configuration.
-* added allow="geolocation" to the inner iframe - per https://sites.google.com/a/chromium.org/dev/Home/chromium-security/deprecating-permissions-in-cross-origin-iframes
 * added ability to hide the recent activities (see setting under the 'ToDo' tab) 
 * added ability to hide the bill pay (see setting under the 'Bill Pay' tab) 
 
@@ -151,3 +150,4 @@ var showKMArticle = function(articleID) {
 * Ability to open a full mashup from the todo list of issues not supported
 * Ability to reset chat conversation on logout
 * Ability to expand chat on initial load of the portal
+* issue with geolocation support with Chrome inside the Mashup - per https://sites.google.com/a/chromium.org/dev/Home/chromium-security/deprecating-permissions-in-cross-origin-iframes
