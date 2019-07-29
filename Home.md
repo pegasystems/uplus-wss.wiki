@@ -1,5 +1,11 @@
 # Uplus WSS static pages
 
+7/25/2019 
+* Reverted some of the changes to add geolocation attribute to the iframe - the previous change was using a customized version of the pegaIAC javascript file that is not compatible with PEga 8.2 and would cause Mashup to no longer work for 8.2 system. The correct fix which is to add the attribute when creating the iframe element is fixed in 8.4 but is not addressed in 8.2 or 8.3 - If you have a use case, where geolocation is required, the options are:
+  1/ use a browser than does not implement feature policy - right now only Chrome on desktop and Android supports this setting - https://developer.mozilla.org/en-US/docs/Web/HTTP/Headers/Feature-Policy 
+  2/ download the 'docs' folder and serve them on your own application/web server - set the request response header to allow for the geolocation feature policy
+  3/ because Github hosted pages do not allow to update the request response header, use the following site instead https://pegawss.firebaseapp.com 
+
 7/23/2019
 * Changed how pegaMashupNavigateBack works on mobile - it will now go back to the home page instead of the quicklink page
 
