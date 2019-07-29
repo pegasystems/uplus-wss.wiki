@@ -1,5 +1,12 @@
 # Uplus WSS static pages
 
+7/29/2019
+* Provided the ability to go directly through the Mashup for the following use cases:
+1. To show the Home hero action - set the url parameter index.html?homeHeroAction=1
+2. To show the Offer action - set the url parameter offer.html?offerAction=1
+3. To show the Bill pay action (needs username) - set the url parameter index.html?pega_userid=xx&viewBill=1
+4. To show the KM Help (needs username) - set the url parameter index.html?pega_userid=xx&viewKMHelp=1
+
 7/25/2019 
 * Reverted some of the changes to add geolocation attribute to the iframe - the previous change was using a customized version of the pegaIAC javascript file that is not compatible with PEga 8.2 and would cause Mashup to no longer work for 8.2 system. The correct fix which is to add the attribute when creating the iframe element is fixed in 8.4 but is not addressed in 8.2 or 8.3 - If you have a use case, where geolocation is required, the options are:
 1. use a browser than does not implement feature policy - right now only Chrome on desktop and Android supports this setting - https://developer.mozilla.org/en-US/docs/Web/HTTP/Headers/Feature-Policy 
