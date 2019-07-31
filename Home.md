@@ -1,5 +1,8 @@
 # Uplus WSS static pages
 
+7/31/2019
+* Fixed issue where vertical scrolling was not working on a mobile device.
+
 7/29/2019
 * Provided the ability to go directly through the Mashup for the following use cases:
 1. To show the Home hero action - set the url parameter index.html?homeHeroAction=1
