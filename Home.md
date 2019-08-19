@@ -1,5 +1,10 @@
 # Uplus WSS static pages
 
+8/19/2019
+* Added new option under Pega Marketing called 'Enable Real-time data streaming'. The offers on the home page when served by Pega Marketing will be tracked through the real-time data stream functionality.
+
+Once the setting is enabled, an overlay will be exposed at the bottom of the page to start/stop the real-time streaming. When the feature is enabled, hovering for more than 3 seconds on an offer will send a real-time event.
+
 7/31/2019
 * Fixed issue where vertical scrolling was not working on a mobile device.
 
