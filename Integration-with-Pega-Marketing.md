@@ -8,6 +8,8 @@ Offers are shown in 4 different places inside the application:
 * account page
 * offer page
 
+[[https://github.com/pegasystems/uplus-wss/blob/master/public/img/docs/PegaMkt-screen6.png|alt=octocat]]
+
 The home page on desktop supports one hero placement and several tile placement offers. 
 ![home page offer on desktop](https://pegasystems.github.io/uplus-wss/img/docs/PegaMkt-screen6.png)
 
