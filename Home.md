@@ -1,5 +1,9 @@
 # Uplus WSS static pages
 
+8/22/2019
+* added fix for the real-time data streaming to pass the MKTID cookie value if present as customer_id if the customer_id is passed as empty.
+* major changes in the settings page to match the updated design - the new setting pages are easier to use and work on a mobile device.
+
 8/19/2019
 * Added new option under Pega Marketing called 'Enable Real-time data streaming'. The offers on the home page when served by Pega Marketing will be tracked through the real-time data stream functionality.
 
