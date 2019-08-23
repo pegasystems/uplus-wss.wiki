@@ -8,23 +8,21 @@ Offers are shown in 4 different places inside the application:
 * account page
 * offer page
 
-[[https://github.com/pegasystems/uplus-wss/blob/master/public/img/docs/PegaMkt-screen6.png|alt=octocat]]
-
-The home page on desktop supports one hero placement and several tile placement offers. 
-![home page offer on desktop](https://pegasystems.github.io/uplus-wss/img/docs/PegaMkt-screen6.png)
-
+The home page on desktop supports one hero placement and several tile placement offers.
+[[https://github.com/pegasystems/uplus-wss/blob/master/wiki/PegaMkt-screen6.png|alt=home page offer on desktop]]
+ 
 On mobile, the home page only support one offer (tile)
-![home page offer on desktop](https://pegasystems.github.io/uplus-wss/img/docs/PegaMkt-screen5.png)
+[[https://github.com/pegasystems/uplus-wss/blob/master/wiki/PegaMkt-screen5.png|alt=home page offer on mobile]]
 
 Inside the account page, you can have one main offer
-![home page offer on desktop](https://pegasystems.github.io/uplus-wss/img/docs/PegaMkt-screen3.png)
+[[https://github.com/pegasystems/uplus-wss/blob/master/wiki/PegaMkt-screen3.png|alt=offer in the account page]]
 
 In the offer page ([example of offer page](https://pegasystems.github.io/uplus-wss/retail_bank/offer.html)),
 you can have several tile placement offers.
-![home page offer on desktop](https://pegasystems.github.io/uplus-wss/img/docs/PegaMkt-screen4.png)
+[[https://github.com/pegasystems/uplus-wss/blob/master/wiki/PegaMkt-screen4.png|alt=offer in the offer page]]
 
 Each place has its own configuration settings where you can configure the following details when you provide the container name, the different placements that can be used and the action to perform when clicking on the offer.
-![home page offer on desktop](https://pegasystems.github.io/uplus-wss/img/docs/PegaMkt-screen1.png)
+[[https://github.com/pegasystems/uplus-wss/blob/master/wiki/PegaMkt-screen1.png|alt=configuration offer]]
 
 If the placement comes back as empty for the offer, it will be automatically added to the page. If the placement  property is not empty, it must match the filter entered in the 'Placement' input field. For example, if you only want to show 2 offers of type Tile, you will need to enter the value 'Tile,Tile'
 
