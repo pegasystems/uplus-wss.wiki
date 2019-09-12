@@ -1,5 +1,10 @@
 # Uplus WSS static pages
 
+9/12/2019
+* added support for the account page on phone - the page provides the same functionality as on desktop
+* swap the account details with the todo widget in the account page - account details is now at the top
+* skip the quicklinks intro page for all industry except for insurance and retail bank
+
 8/22/2019
 * added fix for the real-time data streaming to pass the MKTID cookie value if present as customer_id if the customer_id is passed as empty.
 * major changes in the settings page to match the updated design - the new setting pages are easier to use and work on a mobile device.
