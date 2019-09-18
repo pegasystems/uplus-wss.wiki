@@ -1,5 +1,8 @@
 # Uplus WSS static pages
 
+9/16/2019
+* added ability to display the Pega Chat launcher as a floating button in the top bottom corner instead of as a tab on the right of the screen. The behavior is now the default one and can be changed in the settings page.
+
 9/12/2019
 * added support for the account page on phone - the page provides the same functionality as on desktop
 * swap the account details with the todo widget in the account page - account details is now at the top
