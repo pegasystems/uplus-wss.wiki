@@ -1,5 +1,11 @@
 # Uplus WSS static pages
 
+10/11/2019
+* improved home page with tiles
+
+9/23/2019
+* added 2 new sites for health care: pharma and health services
+
 9/16/2019
 * added ability to display the Pega Chat launcher as a floating button in the top bottom corner instead of as a tab on the right of the screen. The behavior is now the default one and can be changed in the settings page.
 
