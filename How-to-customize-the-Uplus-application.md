@@ -1,5 +1,5 @@
 To customize the Uplus application, download the latest zip file uplus-wss-<version>.zip
-from [gihub release distribution](https://github.com/pegasystems/uplus-wss/releases). The files in this folder are static HTML files that can be dropped in any application. Because the Uplus application is running as a single page application (SPA), it can run on any application server and will load all the functionality from the 'index.html' top level file.
+from [the uplus-wss github release distribution](https://github.com/pegasystems/uplus-wss/releases). The files in this folder are static HTML files that can be dropped in any application. Because the Uplus application is running as a single page application (SPA), it can run on any application server and will load all the functionality from the 'index.html' top level file.
 
 - The folder contains a directory for each industry. To customize the logo or images, replace the images in the 'img' folder. 
 
