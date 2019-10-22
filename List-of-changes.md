@@ -1,5 +1,8 @@
 # Uplus WSS static pages
 
+10/22/2019
+* pass the 'pySkipCookieConsent' to true for all Mashups - this will disable the page that is shown for  AppleWebKit user agent (safari, IOS) indicating that 'This page displays information that requires cookies to be set'. the Pega Mashup JS code shows this cookie consent message for WebKit user agent, as it blocks third party cookies. On confirm action, the JS code hits the pega-url in a new window for the cookie handshake.
+
 10/11/2019
 * improved home page with tiles
 
