@@ -1,7 +1,10 @@
 # Uplus WSS static pages
 
+10/30/2019
+* added support for Pega Marketing proactive notifications in the Uplus application. The ChatBot Javascript code was updated to run the latest version shipped in Pega 8.4. The changes are compatible with Pega 8.3 and Pega 8.4. Two new settings have been added in the ChatBot configuration to turn on this feature and set the dismiss time.
+
 10/22/2019
-* pass the 'pySkipCookieConsent' to true for all Mashups - this will disable the page that is shown for  AppleWebKit user agent (safari, IOS) indicating that 'This page displays information that requires cookies to be set'. the Pega Mashup JS code shows this cookie consent message for WebKit user agent, as it blocks third party cookies. On confirm action, the JS code hits the pega-url in a new window for the cookie handshake.
+* set the 'pySkipCookieConsent' to true for all Mashups - this will disable the page that is shown for  AppleWebKit user agent (safari, IOS) indicating that 'This page displays information that requires cookies to be set'. the Pega Mashup JS code shows this cookie consent message for WebKit user agent, as it blocks third party cookies. On confirm action, the JS code hits the pega-url in a new window for the cookie handshake.
 
 10/11/2019
 * improved home page with tiles
