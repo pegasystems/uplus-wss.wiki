@@ -1,5 +1,8 @@
 # Uplus WSS static pages
 
+11/13/2019
+* added support for direct link to the hero page using the url /heroaction. This url also work on the phone application. Allow the 3rd navigation item (on the right hand side) on the home page to open directly the hero action on phone. This also to open a mashup unauthenticated when sending a link on a phone.
+
 10/30/2019
 * added support for Pega Marketing proactive notifications in the Uplus application. The ChatBot Javascript code was updated to run the latest version shipped in Pega 8.4. The changes are compatible with Pega 8.3 and Pega 8.4. Two new settings have been added in the ChatBot configuration to turn on this feature and set the dismiss time.
 
