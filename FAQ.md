@@ -15,3 +15,13 @@ Modern browsers are now adding feature policy that requires inner iframe to be a
 - deploy the Uplus application on the same host as the Pega platform used for the Mashup
 - deploy the Uplus application on a hosting facility that allows to set the feature policy inside the header
 - use the following hosted application on firebase - [https://pegawss.firebaseapp.com](https://pegawss.firebaseapp.com)
+
+- How to use a different skin when displaying a Mashup
+
+To use the Mashup with the uplus application, it is expected that your application is built on the 'Theme-Clarity:01-01' application rule. The Uplus application will use the correct Cosmos Engage theme palette depending of the industry selected - see 
+[https://github.com/pegasystems/uplus-wss/blob/master/src/components/MashupMainArea.vue]. For example, Comms will use the skin called 'ClaritySkin_HoneyFlower'.
+
+If you re-theme the Uplus application, start from one of the existing 7 themes (ClaritySkin_XXX) and change the primaryColor mixins and other mixins to align with your next branding.
+
+If you want to use a complete different skin, you can tell Uplus to use a different skin by passing the skin name as parameters - you can either set the skin on the quicklink extra parameters settings (the change will only apply to this quicklink) or on the user extra parameters settings (preferred option). In this case set the value of pzSkinName in field - the extra parameters are passed as a set of key values for example key1=value1,key2=value2
+
