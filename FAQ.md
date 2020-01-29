@@ -26,3 +26,5 @@ If you re-theme the Uplus application, start from one of the existing 7 themes (
 
 If you want to use a complete different skin, you can tell Uplus to use a different skin by passing the skin name as parameters - you can either set the skin on the quicklinks extra parameters settings (the change will only apply to this quicklink) or on the user extra parameters settings (preferred option). In this case set the value of pzSkinName in field - the extra parameters are passed as a set of key values for example `key1=value1,key2=value2`
 
+[[https://github.com/pegasystems/uplus-wss/blob/master/wiki/ExtraParameters.png|alt=add parameters]]
+
