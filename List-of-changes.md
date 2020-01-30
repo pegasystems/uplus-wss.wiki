@@ -1,5 +1,10 @@
 # Uplus WSS static pages
 
+1/30/2020
+* fix issue where the parameters set on the user where not passed to the PegaChat - this regression was introduced when upgrading the PegaHelper.js file to use dynamic function to get parameters
+* made changes to the URL path used for the proactiveURL '/prweb/PRRestService/CSSelfServiceNBA/V1/Container' 
+* added new option to clear the chat session on logout - this new setting is available under the Pega Chat configuration. After logout, the Chat window will be auto-collapsed and the session will be logged out - a new Pega Chat session will be recreated
+
 11/13/2019
 * added support for direct link to the hero page using the url ..../heroaction (for example  https://pegasystems.github.io/uplus-wss/retail_bank/heroaction). This url also works on the phone application. 
 * added support for the 3rd navigation item on the phone home page (right hand side) - the button will now directly go to the hero action. This functionality can be used open a mashup unauthenticated.
