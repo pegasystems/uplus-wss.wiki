@@ -1,3 +1,6 @@
+1/31/2020
+* Page will automatically scroll to the top when changing pages. 
+
 1/30/2020
 * fix issue where the parameters set on the user where not passed to the PegaChat - this regression was introduced when upgrading the PegaHelper.js file to use dynamic function to get parameters
 * made changes to the URL path used for the proactiveURL '/prweb/PRRestService/CSSelfServiceNBA/V1/Container' 
