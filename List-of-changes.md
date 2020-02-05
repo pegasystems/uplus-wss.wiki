@@ -24,6 +24,9 @@
 10/11/2019
 * improved home page with tiles
 
+## List of changes included in uplus-wss 1.1.0 delivered on 9/29/2019
+see distribution https://github.com/pegasystems/uplus-wss/releases/tag/1.1.0
+
 9/23/2019
 * added 2 new sites for health care: pharma and health services
 
