@@ -1,3 +1,7 @@
+
+2/5/2020
+* Fix copyright in the footer to use the current year - changed the string in the config.file for the copyright key to no longer contain the (C) and the year - after this update, the copyright string now only contains the company name (in this case Pegasystems) and can be customized.
+
 1/31/2020
 * Page will automatically scroll to the top when changing pages. 
 * proactiveURL request will be called again after login
