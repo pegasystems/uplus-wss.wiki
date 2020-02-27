@@ -1,3 +1,6 @@
+2/27/2010
+* Added site for UPlus Auto
+
 2/10/2020
 * Fix an issue where the port 80 was automatically passed when configuring the Pega Marketing with https and not specifying a default port - After this change the port 80 will not longer be added when the port number is not specified in the Pega Marketing setting page. if using default ports, you just need to provide the url - for example http://hostname or https://hostname. If you are not using default ports, you can specify it through the port value
 ![image](https://user-images.githubusercontent.com/29442140/74158232-b5550d00-4be7-11ea-9542-6364b0f2fd71.png)
