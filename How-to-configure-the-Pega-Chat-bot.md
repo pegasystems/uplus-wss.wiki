@@ -2,15 +2,28 @@ To setup a new Web Chat bot - you can review the following document for more det
 
 You can also follow this Pega Academy course https://academy.pega.com/library/83/configuring-a-web-chatbot
 
-1/ When logged in as the application built on CSSelfService, create a new channel interface of type 'Web Chatbot'
+1/ When logged in as the application built on CSSelfService, create a new channel interface of type 'Web Chatbot'. Enter a name for the Web Chatbot interface and configure the template operator to use in the 'Connection' tab. Save the channel interface
 
 <img width="153" alt="Screen Shot 2020-03-23 at 4 38 34 PM" src="https://user-images.githubusercontent.com/29442140/77361019-dbacb300-6d24-11ea-82d4-a6798b390026.png">
 
-2/ Enter a name for the Web Chatbot interface and configure the template operator to use in the 'Connection' tab
-   save the channel interface
+3/ If using Pega 8.4 or below, 
 
-3/ Go to the Mashup tab and click on the 'Generate' button to generate a mashup configuration
-<img width="1080" alt="Screen Shot 2020-03-23 at 4 36 26 PM" src="https://user-images.githubusercontent.com/29442140/77361032-dfd8d080-6d24-11ea-8156-cf53fe0c0e06.png">
+   use the Self-service configuration portal to create a new configuration. Make sure to point the channel interface you created
 
-4/ The url, config name, application name and bot id can all be mapped to the screen above
+<img width="1053" alt="Screen Shot 2020-03-23 at 5 08 24 PM" src="https://user-images.githubusercontent.com/29442140/77363449-229ca780-6d29-11ea-9204-48515bc6126d.png">
+
+  Click the download button to download the zip file to test if the chatbot is working
+  open the PegaHelper.js - you will find the application name and the botID
+
+<img width="1042" alt="Screen Shot 2020-03-23 at 5 13 58 PM" src="https://user-images.githubusercontent.com/29442140/77364073-372d6f80-6d2a-11ea-81fb-60813c923189.png">
+
+<img width="1234" alt="Screen Shot 2020-03-23 at 5 14 43 PM" src="https://user-images.githubusercontent.com/29442140/77364140-51ffe400-6d2a-11ea-841b-4ce0681b9608.png">
+  
+  the config name is the name of the channel interface and the url is the 'Pega Application URL'
+
+4/ If using Pega 8.5 or higher, go to the Mashup tab in the interface channel and click on the 'Generate' button to generate a mashup configuration
+
+<img width="1049" alt="Screen Shot 2020-03-23 at 5 08 09 PM" src="https://user-images.githubusercontent.com/29442140/77363433-1d3f5d00-6d29-11ea-9630-02e83ef9738f.png">
+
+5/ The url, config name, application name and bot id can all be mapped to the screen above
 <img width="1263" alt="Screen Shot 2020-03-23 at 4 37 18 PM" src="https://user-images.githubusercontent.com/29442140/77361036-e2d3c100-6d24-11ea-9058-eedca1bdf8dd.png">
