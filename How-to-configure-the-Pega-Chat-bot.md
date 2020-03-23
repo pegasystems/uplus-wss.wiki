@@ -1,4 +1,6 @@
-To setup a new Web Chat bot - you can review the following document for more details https://community.pega.com/knowledgebase/articles/web-chatbot
+To setup a new Web Chat bot - you can review the following document for more details https://community.pega.com/knowledgebase/articles/pega-customer-service/step-6-configuring-and-deploying-web-chatbot
+
+You can also follow this Pega Academy course https://academy.pega.com/library/83/configuring-a-web-chatbot
 
 1/ When logged in as the application built on CSSelfService, create a new channel interface of type 'Web Chatbot'
 
