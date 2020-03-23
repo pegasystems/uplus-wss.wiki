@@ -12,14 +12,15 @@ You can also follow this Pega Academy course https://academy.pega.com/library/83
 
 <img width="1053" alt="Screen Shot 2020-03-23 at 5 08 24 PM" src="https://user-images.githubusercontent.com/29442140/77363449-229ca780-6d29-11ea-9204-48515bc6126d.png">
 
-  Click the download button to download the zip file to test if the chatbot is working
-  open the PegaHelper.js - you will find the application name and the botID
+  - Click the download button to download the zip file to test if the chatbot is working.
+
+  - Open the PegaHelper.js - you will find the application name and the botID
 
 <img width="1042" alt="Screen Shot 2020-03-23 at 5 13 58 PM" src="https://user-images.githubusercontent.com/29442140/77364073-372d6f80-6d2a-11ea-81fb-60813c923189.png">
 
 <img width="1234" alt="Screen Shot 2020-03-23 at 5 14 43 PM" src="https://user-images.githubusercontent.com/29442140/77364140-51ffe400-6d2a-11ea-841b-4ce0681b9608.png">
   
-  the config name is the name of the channel interface and the url is the 'Pega Application URL'
+  - the config name is the name of the channel interface and the url is the 'Pega Application URL'
 
 4/ If using **Pega 8.5 **or higher, go to the Mashup tab in the interface channel and click on the 'Generate' button to generate a mashup configuration
 
