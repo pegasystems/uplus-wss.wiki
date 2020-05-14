@@ -2,10 +2,10 @@
 * Added ability to hide the KPI details for the health care sites - the settings is under the 'ToDo' component in the settings page
 * Added a new banner component that can be shown in the account page at the first component (above all the other components). The Banner is configured in the Settings page and can open a Mashup case, similar to Bill Pay. The background color of the banner is also configurable from the settings page as well as the ability to hide the component.
 The text of the banner can be configured in the lang file using the keys banner_xxx - the default values are
-  `banner_icon: 'pi-warn-solid',`
-  `banner_title: 'Uplus Assistance',`
-  `banner_desc: 'Need assistance? Start here to request assistance',`
-  `banner_action: 'Request assistance',`
+  `banner_icon: pi-warn-solid`,
+  `banner_title: Uplus Assistance`,
+  `banner_desc: Need assistance? Start here to request assistance`,
+  `banner_action: Request assistance`
 
 2/27/2010
 * Added site for UPlus Auto
