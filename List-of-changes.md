@@ -1,3 +1,6 @@
+6/13/2020
+* Added support for channelID in the setting page for each mashup - the channelID is passed as the data-pega-channelID parameter on the mashup div and is needed when Basic Access Control (BAC) is turned on 
+
 5/14/2020
 * Added ability to hide the KPI details for the health care sites - the settings is under the 'ToDo' component in the settings page
 * Added a new banner component that can be shown in the account page at the first component (above all the other components). The Banner is configured in the Settings page and can open a Mashup case, similar to Bill Pay. The background color of the banner is also configurable from the settings page as well as the ability to hide the component.
