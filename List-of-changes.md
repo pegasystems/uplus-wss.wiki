@@ -1,3 +1,9 @@
+
+6/30/2020
+* Added support for the channel for Pega Marketing when using the real-time streaming API - the value was previously hardcoded to 'Web' and can now be set in the settings page
+* Fix the sendRTSEvent function to be aligned with the latest changes in realtimecontainerscript.js
+* Change the logic used to parse the service-worker and cache-manifest files to use a node script instead so that it can work on Windows machines.
+
 6/13/2020
 * Added support for channelID in the setting page for each mashup - the channelID is passed as the data-pega-channelID parameter on the mashup div and is needed when Basic Access Control (BAC) is turned on 
 
