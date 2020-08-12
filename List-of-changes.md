@@ -1,4 +1,7 @@
 
+8/12/2020
+* Updated pegaHelper JS file to support the action downloadBotTranscript
+
 6/30/2020
 * Added support for the channel for Pega Marketing when using the real-time streaming API - the value was previously hardcoded to 'Web' and can now be set in the settings page
 * Fix the sendRTSEvent function to be aligned with the latest changes in realtimecontainerscript.js
