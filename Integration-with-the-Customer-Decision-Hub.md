@@ -1,4 +1,4 @@
-The Uplus WSS app showcases how to integrate with the Pega Marketing application to display real-time offers and send real-time streaming event to the system to track user interaction.
+The Uplus WSS app showcases how to integrate with the Customer Decision Hub application to display real-time offers and send real-time streaming event to the system to track user interaction.
 
 ## Display real-time offers
 
