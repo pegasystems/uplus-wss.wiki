@@ -32,7 +32,7 @@ If you want to use a complete different skin, you can tell Uplus to use a differ
 
 Create a button with the runscript action and call the API 'pegaMashupNavigateBack' on click. This JS function will communicate with the top level document using postMessage to let the Uplus application to navigate to the main page (could be the acccount page or home page). This function in included in the OTB Work-!Perform harness provided by the Clarity Theme - see the section pyB2CActionAreaInc
 
-If this is not working correctly, make sure that you have correctly set the host url of the Uplus app in the application rule under the security tab (Mashup)
+If this is still not working correctly, make sure that you have correctly set the host url of the Uplus app in the application rule under the security tab (Mashup)
 
 If this is correctly setup and not working, right click inside the Mashup and click 'Inspect' to open the browser dev tools
 
@@ -41,11 +41,13 @@ If this is correctly setup and not working, right click inside the Mashup and cl
 Go to console and confirm that you are running inside the Mashup iframe
 ![image](https://user-images.githubusercontent.com/29442140/92146972-79360380-ede8-11ea-866e-64aba83cc981.png)
 
-Finally run the following commend in the console
+Finally run the following commands in the console
 ![image](https://user-images.githubusercontent.com/29442140/92147054-95d23b80-ede8-11ea-97f0-2a4d05f3837d.png)
+
+If the function is not defined (first command), then it is likely that the fragment 'pyB2CActionAreaInc' is not included - Check that you have not customized the Perform harness and included sections shipped in Theme-Clarity at work- in your case type class.
+
+If the value of the strDomainWhitelist is empty, then you have not configured correctly the application rule (Mashup config)
 
 If the last command works and move you back to the account page, then you need to double check the button configuration on the Mashup
 
-If the function is not defined, then it is likely that the fragment 'pyB2CActionAreaInc' is not included - Check that you have not
-customized the Perform harness and included sections shipped in Theme-Clarity at work- in your case type class.
 
