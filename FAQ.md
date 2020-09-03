@@ -46,4 +46,6 @@ Finally run the following commend in the console
 
 If the last command works and move you back to the account page, then you need to double check the button configuration on the Mashup
 
+If the function is not defined, then it is likely that the fragment 'pyB2CActionAreaInc' is not included - Check that you have not
+customized the Perform harness and included sections shipped in Theme-Clarity at work- in your case type class.
 
