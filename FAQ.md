@@ -28,3 +28,22 @@ If you want to use a complete different skin, you can tell Uplus to use a differ
 
 [[https://github.com/pegasystems/uplus-wss/blob/master/wiki/ExtraParameters.png|alt=add parameters]]
 
+- ## In the Mashup, I want to navigate back to the Home page
+
+Create a button with the runscript action and called the API called 'pegaMashupNavigateBack'. This JS function will communicate with the top level document using postMessage to let the Uplus application to navigate to the main page (could be the acccount page or home page)
+
+If this is not working correctly, make sure that you have correctly set the host url of the Uplus app in the application rule under the security tab (Mashup)
+
+If this is correctly setup and not working, right click inside the Mashup and click 'Inspect' to open the browser dev tools
+
+![image](https://user-images.githubusercontent.com/29442140/92146884-5e638f00-ede8-11ea-98b9-bbbaad147df2.png)
+
+Go to console and confirm that you are running inside the Mashup iframe
+![image](https://user-images.githubusercontent.com/29442140/92146972-79360380-ede8-11ea-866e-64aba83cc981.png)
+
+Finally run the following commend in the console
+![image](https://user-images.githubusercontent.com/29442140/92147054-95d23b80-ede8-11ea-97f0-2a4d05f3837d.png)
+
+If the last command works and move you back to the account page, then you need to double check the button configuration on the Mashup
+
+
