@@ -30,7 +30,7 @@ If you want to use a complete different skin, you can tell Uplus to use a differ
 
 - ## In the Mashup, I want to navigate back to the Home page
 
-Create a button with the runscript action and called the API called 'pegaMashupNavigateBack'. This JS function will communicate with the top level document using postMessage to let the Uplus application to navigate to the main page (could be the acccount page or home page)
+Create a button with the runscript action and call the API 'pegaMashupNavigateBack' on click. This JS function will communicate with the top level document using postMessage to let the Uplus application to navigate to the main page (could be the acccount page or home page). This function in included in the OTB Work-!Perform harness provided by the Clarity Theme - see the section pyB2CActionAreaInc
 
 If this is not working correctly, make sure that you have correctly set the host url of the Uplus app in the application rule under the security tab (Mashup)
 
