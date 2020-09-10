@@ -1,3 +1,8 @@
+9/10/2020
+* Fix parameter set on the Mashup when opening a KM article from chat - Remove the FromWSS=true parameter and instead pass the ArticleID through the preActivityParams parameter
+
+![image](https://user-images.githubusercontent.com/29442140/92764730-ab081680-f362-11ea-8897-4ddd9409443c.png)
+
 
 8/12/2020
 * Updated pegaHelper JS file to support the action downloadBotTranscript
