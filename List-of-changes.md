@@ -1,3 +1,6 @@
+9/29/2020
+* Added new setting to hide the button for the banner
+
 9/10/2020
 * Fix parameter set on the Mashup when opening a KM article from chat - Remove the FromWSS=true parameter and instead pass the ArticleID through the preActivityParams parameter
 
