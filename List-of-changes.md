@@ -1,3 +1,6 @@
+10/16/2020
+* Reverted some of the changes done on 6/30/2020 - the endpoint for the RTS event is reverted back to 'DigitalActivityStream' instead of 'Event'. Other changes done on 6/30/2020 on the parameters sent through the URL are not changed.
+ 
 9/29/2020
 * Added new setting to hide the button for the banner
 
