@@ -50,4 +50,6 @@ If the value of the strDomainWhitelist is empty, then you have not configured co
 
 If the last command works and move you back to the account page, then you need to double check the button configuration on the Mashup
 
+## I am getting the error 'Unregistered mashup'
 
+You are likely running the Pega Platform with BAC (Broken Access Control) turned ON - follow these steps to resolve the issue: https://github.com/pegasystems/uplus-wss/wiki/Configuring-the-mashup-for-systems-that-have-BAC-turned-ON
