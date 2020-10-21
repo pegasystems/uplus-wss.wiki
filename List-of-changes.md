@@ -1,3 +1,7 @@
+10/21/2020
+* Reverted some of the changed done on 6/30/2020 and send back the original parameters.
+* Changed Mashup configuration to set data-pega-isretained to true - Passing data-pega-isretained to true will make the same work object render on browser refresh for mashup actions createNewWork and openAssignment.
+
 10/16/2020
 * Reverted some of the changes done on 6/30/2020 - the endpoint for the RTS event is reverted back to 'DigitalActivityStream' instead of 'Event'. Other changes done on 6/30/2020 on the parameters sent through the URL are not changed.
  
