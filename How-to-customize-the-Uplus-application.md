@@ -18,13 +18,11 @@ The zip file contains a directory for each industry. Inside each industry folder
 
 ## Fixing the redirect and browser refresh issues
 
-You need to configure your tomcat server to use the 404.html file that is present in the root directory. This file is used to handle browser refresh and redirect to the correct url if the url is not found. 
+You need to configure your tomcat server to use the 404.html file that is present in the root directory. This file is used to handle browser refresh and redirect to the correct url if the url is not found. The file web.xml is present in the conf folder.
 
 Edit the file web.xml and edit the location to point to the 404.html present in the zip file. 
 ![image](https://user-images.githubusercontent.com/29442140/73496758-4c6bca80-4387-11ea-8e17-39fa1fd6dd92.png)
 
-If you are using the Apache Tomcat app server, the file web.xml is present in the conf folder.
- 
 ## Changing the overview screen
 - To change the account overview screen, edit the file 'config-flow.js' located in the 'js' folder
 
