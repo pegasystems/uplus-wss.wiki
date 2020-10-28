@@ -18,10 +18,27 @@ The zip file contains a directory for each industry. Inside each industry folder
 
 ## Fixing the redirect and browser refresh issues
 
-You need to configure your tomcat server to use the 404.html file that is present in the root directory. This file is used to handle browser refresh and redirect to the correct url if the url is not found. The file web.xml is present in the conf folder.
+You need to configure your tomcat server to use the 404.html file that is present in the root directory. This file is used to handle browser refresh and redirect to the correct url if the url is not found. 
 
-Edit the file web.xml and edit the location to point to the 404.html present in the zip file. 
-![image](https://user-images.githubusercontent.com/29442140/73496758-4c6bca80-4387-11ea-8e17-39fa1fd6dd92.png)
+Add a new file called web.xml inside the webapps/uplusapp/WEB-INF folder with the following changes
+
+<web-app xmlns="http://xmlns.jcp.org/xml/ns/javaee"
+  xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+  xsi:schemaLocation="http://xmlns.jcp.org/xml/ns/javaee
+                      http://xmlns.jcp.org/xml/ns/javaee/web-app_3_1.xsd"
+  version="3.1"
+  metadata-complete="true">
+
+  <display-name>Uplus application</display-name>
+  <description>
+     The Uplus application is a typical web application built as a Progressive Web Application (PWA) with one of the latest framework (Vue.js). It showcases how a Single Page Application (SPA) can be integrated with the Pega Platform around Mashup, Co-Browse, Pega chat and Knowledge Management as well as with Customer Decision Hub for offers and realtime streams
+  </description>
+  <error-page>
+	  <error-code>404</error-code>
+	  <location>/404.html</location>
+  </error-page>
+</web-app>
+
 
 ## Changing the overview screen
 - To change the account overview screen, edit the file 'config-flow.js' located in the 'js' folder
