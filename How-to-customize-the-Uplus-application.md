@@ -22,22 +22,7 @@ You need to configure your tomcat server to use the 404.html file that is presen
 
 Add a new file called web.xml inside the webapps/uplusapp/WEB-INF folder with the following changes
 
-<web-app xmlns="http://xmlns.jcp.org/xml/ns/javaee"
-  xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
-  xsi:schemaLocation="http://xmlns.jcp.org/xml/ns/javaee
-                      http://xmlns.jcp.org/xml/ns/javaee/web-app_3_1.xsd"
-  version="3.1"
-  metadata-complete="true">
-
-  <display-name>Uplus application</display-name>
-  <description>
-     The Uplus application is a typical web application built as a Progressive Web Application (PWA) with one of the latest framework (Vue.js). It showcases how a Single Page Application (SPA) can be integrated with the Pega Platform around Mashup, Co-Browse, Pega chat and Knowledge Management as well as with Customer Decision Hub for offers and realtime streams
-  </description>
-  <error-page>
-	  <error-code>404</error-code>
-	  <location>/404.html</location>
-  </error-page>
-</web-app>
+![image](https://user-images.githubusercontent.com/29442140/97442605-69c2ca80-1900-11eb-8dc6-fab8aa597412.png)
 
 
 ## Changing the overview screen
