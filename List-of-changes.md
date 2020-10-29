@@ -1,3 +1,7 @@
+10/28/2020
+* Added the web.xml in the WEB-INF folder to handle automatically the 404.html redirect
+* Do not generate the card for the quicklinks on desktop if all quicklinks are hidden
+
 10/21/2020
 * Reverted some of the changed done on 6/30/2020 for the RTS event and will now send back the original parameters.
 * Changed Mashup configuration to set data-pega-isretained to true - Passing data-pega-isretained to true will make the same work object render on browser refresh for mashup actions createNewWork and openAssignment. After this change, doing a browser refresh on quicklinks will keep the mashup in the previous state - added logic to terminate the Mashup requestor for quicklinks when moving back to the account page.
