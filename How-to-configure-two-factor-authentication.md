@@ -1,4 +1,4 @@
-To provide support for two-factor authentication, we rely on the Pega Platform to generate a One Time Password (OTP) that will be requested through the DX API v1 using the first endpoint. This endpoint supports two ways to send the OTP to the user, through email or SMS. One the user enter the OTP in the Uplus app, the OTP is validated using the 2nd endpoint.
+To provide support for two-factor authentication, we rely on the Pega Platform to generate a One Time Password (OTP) that will be requested through the DX API v1 using the authenticate/ODP endpoint. This endpoint supports two options to send the OTP to the user, through email or SMS. Once the user enters the OTP in the Uplus application, the OTP is validated using the 2nd endpoint.
 ![image](https://user-images.githubusercontent.com/29442140/97818734-248cf880-1c72-11eb-9ff6-64e4aebb4cc8.png)
 
 Two factor authentication can be configured for the Uplus application through the 'General' category under the settings tab.
