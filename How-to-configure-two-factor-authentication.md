@@ -21,3 +21,4 @@ This feature is also implemented on the phone version of the Uplus app either th
 ![image](https://user-images.githubusercontent.com/29442140/97819067-4ab39800-1c74-11eb-9b02-3866a18039b4.png)
 
 
+Note: Special thanks to Piotr Koszela for implementing the two-factor authentication feature and providing a detailed branch with the changes.
