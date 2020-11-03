@@ -33,7 +33,7 @@ The action dropdown supports the following options:
 - PopUp => The offer will be opened as a new browser tab using the clickThroughURL parameter
 - TopURL => The offer will be opened in the same document using the clickThroughURL parameter
 
-## Using RTS event
+## Using RTS events
 
 There is no endpoint provided OTB in the Customer Decision Hub that supports these RTS event - you can add a REST endpoint called DigitalActivityStream under the PegaMKTContainer service package.
 
