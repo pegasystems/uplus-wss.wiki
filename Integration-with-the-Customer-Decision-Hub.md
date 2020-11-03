@@ -32,3 +32,11 @@ The action dropdown supports the following options:
 - Mashup => The offer will open the clickThrough url inside an iframe - this setup is usually used to render the offer inside a Pega Mashup
 - PopUp => The offer will be opened as a new browser tab using the clickThroughURL parameter
 - TopURL => The offer will be opened in the same document using the clickThroughURL parameter
+
+## Using RTS event
+
+There is no endpoint provided OTB in the Customer Decision Hub that supports these RTS event - you can add a REST endpoint called DigitalActivityStream under the PegaMKTContainer service package.
+
+Currently only FS retail instance has these rules by default.
+
+To tweak the functionality if you have your own endpoint, you can edit the JS file called 'realtimecontainer.js' present under the js folder and modify the function sendRTSEvent. This function will receive the customerID and the item object which has a category and a name.
