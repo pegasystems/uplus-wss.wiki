@@ -35,7 +35,7 @@ The action dropdown supports the following options:
 
 ## Using RTS events
 
-There is no endpoint provided OTB in the Customer Decision Hub that supports these RTS event - you can add a REST endpoint called DigitalActivityStream under the PegaMKTContainer service package.
+There is no endpoint provided OTB in the Customer Decision Hub that supports these RTS events - you can add a REST endpoint called DigitalActivityStream under the PegaMKTContainer service package.
 
 Currently only FS retail instance has these rules by default.
 
