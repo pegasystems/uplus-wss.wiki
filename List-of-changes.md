@@ -1,3 +1,6 @@
+1/7/2021
+* Add support for tenantid in all the mashup configuration include Chat.
+
 12/7/2020
 * When using the app on a phone, the home page was shown when using the quicklinks to authenticate the user (pega_userid=xxx) - it is not possible to go directly to the quicklinks page (middle page) by adding the extra parameters todoclass = <class of the todo settings> - for example <hostname>/retail_bank/index.html?pega_userid=xxxx&todoclass=Data-Portal
 
