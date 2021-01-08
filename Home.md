@@ -12,4 +12,4 @@ It has themes for different industries and works on both desktop and mobile usin
 
 [[https://github.com/pegasystems/uplus-wss/blob/master/wiki/uplus_intro_1.png|alt=Uplus intro]]
 
-For more details, open the links in the right panels 
+For more details, there are more specific document pages in the right panel under 'Pages'
