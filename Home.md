@@ -12,9 +12,4 @@ It has themes for different industries and works on both desktop and mobile usin
 
 [[https://github.com/pegasystems/uplus-wss/blob/master/wiki/uplus_intro_1.png|alt=Uplus intro]]
 
-For more details
-* [Integration with the Customer Decision Hub](https://github.com/pegasystems/uplus-wss/wiki/Integration-with-the-Customer-Decision-Hub)
-* [List of changes](https://github.com/pegasystems/uplus-wss/wiki/List-of-changes)
-* [FAQ](https://github.com/pegasystems/uplus-wss/wiki/FAQ)
-* [How to customize the Uplus application](https://github.com/pegasystems/uplus-wss/wiki/How-to-customize-the-Uplus-application)
-
+For more details, open the links in the right panels 
