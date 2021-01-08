@@ -38,6 +38,6 @@ You can add several quicklinks defined in your applications using the settings p
 **Nte** It is possible to hide a quicklink from the account page by going to the 'Quick Links' page under Settings and checking the checkbox 'Hide from account page' to hide it from the account. The quicklink can still be accessed through the shortcut url using index.html?pega_userid=foo&quicklinkclass=Work-Test
 
 
-# Identify that a deep link is used in the Pega Platform
+# Identify if a deep link is used
 
 The parameter 'isDeepLink=true' when using a deep link like 'index.html?pega_userid=test&quicklinkclass=foo' is automatically sent as true for all Mashup configuration sent for the session; that includes the todo list or any quicklinks. The parameter is not sent when the user is not logged in through a deeplink. The deeplink state is reset on logout.
