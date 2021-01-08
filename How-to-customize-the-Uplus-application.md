@@ -18,6 +18,8 @@ The zip file contains a directory for each industry. Inside each industry folder
 
 ## Fixing the redirect and browser refresh issues
 
+**Important Note:** This change is not needed if you are using the war file provided in the distribution file or using the latest files from the docs folder. the war file already contains the update web.xml to deal with the redirect. see [https://github.com/pegasystems/uplus-wss/blob/master/docs/WEB-INF/web.xml](https://github.com/pegasystems/uplus-wss/blob/master/docs/WEB-INF/web.xml)
+ 
 You need to configure your tomcat server to use the 404.html file that is present in the root directory. This file is used to handle browser refresh and redirect to the correct url if the url is not found. 
 
 Add a new file called web.xml inside the webapps/uplusapp/WEB-INF folder with the following changes
