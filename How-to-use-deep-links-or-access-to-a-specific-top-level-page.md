@@ -1,0 +1,43 @@
+# Top level pages
+
+The Uplus application has several direct pages that you can access
+* index.html (home page) [https://pegasystems.github.io/uplus-wss/retail_bank/index.html](https://pegasystems.github.io/uplus-wss/retail_bank/index.html)
+* offer.html (offer page) [https://pegasystems.github.io/uplus-wss/retail_bank/offer.html](https://pegasystems.github.io/uplus-wss/retail_bank/offer.html)
+* landingpage.html (landing page for offers) [https://pegasystems.github.io/uplus-wss/retail_bank/landingpage.html](https://pegasystems.github.io/uplus-wss/retail_bank/landingpage.html)
+* category.html (mainly a promo page) [https://pegasystems.github.io/uplus-wss/retail_bank/category.html](https://pegasystems.github.io/uplus-wss/retail_bank/category.html)
+
+# Deep linking
+
+It is also possible to use a deep link to access directly to some of the pages of the application
+
+## account page deep link
+
+To access directly to the account page, you just need to provide the username that should be loaded to get authenticated - you can either pass the **username** or the **pega_userid**
+
+`index.html?pega_userid=foo`
+or
+`index.html?username=joe@pegasystems.com`
+
+**Note** on a mobile device, the url above will keep you on the home page but your operator icon will be shown as authenticated 
+If you want to go to the quicklinks page (which is the middle page where all the quicklinks are listed) you need to add the extra parameter todoclass. the value of todoclass should be the same as the setting 'classname' for the ToDo component in the settings page.
+
+for example 
+`index.html?pega_userid=foo&todoclass=Data-Portal`
+
+
+## quicklink page
+
+You can add several quicklinks defined in your applications using the settings page - to directly access one of these quicklinks, you will need to be authenticated (e.g provide a valid user) and provide the class of the quicklink to open. the value of quicklinkclass must be the same as the one defined as 'Classname' under the quicklink setting page. If you have several quicklinks with the same classname, the first one will be used
+
+`index.html?pega_userid=foo&quicklinkclass=Work-Test`
+
+**Note** It is possible to pass extra parameter to the quicklink that will be sent directly to the Mashup as extra params. The extra params are passed as is to the Mashup iframe. For example
+
+`index.html?pega_userid=foo&quicklinkclass=Work-Test&param1=value1&param2=value2`
+
+**Nte** It is possible to hide a quicklink from the account page by going to the 'Quick Links' page under Settings and checking the checkbox 'Hide from account page' to hide it from the account. The quicklink can still be accessed through the shortcut url using index.html?pega_userid=foo&quicklinkclass=Work-Test
+
+
+# Identify that a deep link is used in the Pega Platform
+
+The parameter 'isDeepLink=true' when using a deep link like 'index.html?pega_userid=test&quicklinkclass=foo' is automatically sent as true for all Mashup configuration sent for the session; that includes the todo list or any quicklinks. The parameter is not sent when the user is not logged in through a deeplink. The deeplink state is reset on logout.
