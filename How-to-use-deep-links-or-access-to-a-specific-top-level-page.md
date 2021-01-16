@@ -5,7 +5,7 @@ The Uplus application has several direct pages that you can access
 * offer.html (offer page) https://pegasystems.github.io/uplus-wss/retail_bank/offer.html
 * landingpage.html (landing page for offers) https://pegasystems.github.io/uplus-wss/retail_bank/landingpage.html
 
-For the retail bank application only, it has the following additional pages for use with the Customer Decision Hub
+For the retail bank application only, additional pages for use with the Customer Decision Hub are provided. The 4 offer pages are accessible through a direct link in the top navigation (main menu)
 * category.html (mainly a promo page) https://pegasystems.github.io/uplus-wss/retail_bank/category.html
 * offer1.html https://pegasystems.github.io/uplus-wss/retail_bank/offer1.html
 * offer2.html https://pegasystems.github.io/uplus-wss/retail_bank/offer2.html
@@ -16,7 +16,7 @@ For the retail bank application only, it has the following additional pages for 
 
 It is also possible to use a deep link to access directly to some of the pages of the application
 
-## account page deep link
+## Account page deep link
 
 To access directly to the account page, you just need to provide the username that should be loaded to get authenticated - you can either pass the **username** or the **pega_userid**
 
@@ -31,7 +31,7 @@ for example
 `index.html?pega_userid=foo&todoclass=Data-Portal`
 
 
-## quicklink page
+## Quicklink pages
 
 You can add several quicklinks defined in your applications using the settings page - to directly access one of these quicklinks, you will need to be authenticated (e.g provide a valid user) and provide the class of the quicklink to open. the value of quicklinkclass must be the same as the one defined as 'Classname' under the quicklink setting page. If you have several quicklinks with the same classname, the first one will be used
 
@@ -42,7 +42,6 @@ You can add several quicklinks defined in your applications using the settings p
 `index.html?pega_userid=foo&quicklinkclass=Work-Test&param1=value1&param2=value2`
 
 **Nte** It is possible to hide a quicklink from the account page by going to the 'Quick Links' page under Settings and checking the checkbox 'Hide from account page' to hide it from the account. The quicklink can still be accessed through the shortcut url using index.html?pega_userid=foo&quicklinkclass=Work-Test
-
 
 # Identify if a deep link is used
 
