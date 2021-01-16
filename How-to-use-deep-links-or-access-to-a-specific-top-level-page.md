@@ -1,10 +1,16 @@
 # Top level pages
 
 The Uplus application has several direct pages that you can access
-* index.html (home page) [https://pegasystems.github.io/uplus-wss/retail_bank/index.html](https://pegasystems.github.io/uplus-wss/retail_bank/index.html)
-* offer.html (offer page) [https://pegasystems.github.io/uplus-wss/retail_bank/offer.html](https://pegasystems.github.io/uplus-wss/retail_bank/offer.html)
-* landingpage.html (landing page for offers) [https://pegasystems.github.io/uplus-wss/retail_bank/landingpage.html](https://pegasystems.github.io/uplus-wss/retail_bank/landingpage.html)
-* category.html (mainly a promo page) [https://pegasystems.github.io/uplus-wss/retail_bank/category.html](https://pegasystems.github.io/uplus-wss/retail_bank/category.html)
+* index.html (home page) https://pegasystems.github.io/uplus-wss/retail_bank/index.html
+* offer.html (offer page) https://pegasystems.github.io/uplus-wss/retail_bank/offer.html
+* landingpage.html (landing page for offers) https://pegasystems.github.io/uplus-wss/retail_bank/landingpage.html
+
+For the retail bank application only, it has the following additional pages for use with the Customer Decision Hub
+* category.html (mainly a promo page) https://pegasystems.github.io/uplus-wss/retail_bank/category.html
+* offer1.html https://pegasystems.github.io/uplus-wss/retail_bank/offer1.html
+* offer2.html https://pegasystems.github.io/uplus-wss/retail_bank/offer2.html
+* offer3.html https://pegasystems.github.io/uplus-wss/retail_bank/offer3.html
+* offer4.html https://pegasystems.github.io/uplus-wss/retail_bank/offer4.html
 
 # Deep linking
 
