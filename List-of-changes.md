@@ -1,5 +1,10 @@
+1/16/2021
+* Added support for 4 new offer pages for Customer Decision Hub for the retail_bank industry. Other industries could have additional pages too but they are not exposed. New language tokens added for these 4 pages. The offers in the lang file is now an array list.
+* Offers will now show the main navigation link and can be accesses when authenticated or not and can transition the login state while staying active
+* Added support for the browser back button
+
 1/7/2021
-* Add support for tenantid in all the mashup configuration include Chat.
+* Added support for tenantid in all the mashup configuration including Chat.
 
 12/7/2020
 * When using the app on a phone, the home page was shown when using the quicklinks to authenticate the user (pega_userid=xxx) - it is not possible to go directly to the quicklinks page (middle page) by adding the extra parameters todoclass = <class of the todo settings> - for example <hostname>/retail_bank/index.html?pega_userid=xxxx&todoclass=Data-Portal
