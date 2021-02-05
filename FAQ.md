@@ -46,10 +46,25 @@ Finally run the following commands in the console
 
 If the function is not defined (first command), then it is likely that the fragment 'pyB2CActionAreaInc' is not included - Check that you have not customized the Perform harness and included sections shipped in Theme-Clarity at work- in your case type class.
 
-If the value of the strDomainWhitelist is empty, then you have not configured correctly the application rule (Mashup config)
+If the value of the **strDomainWhitelist** is empty, then you have not configured correctly the application rule (Mashup config)
 
 If the last command works and move you back to the account page, then you need to double check the button configuration on the Mashup
 
 ## I am getting the error 'Unregistered mashup'
 
 You are likely running the Pega Platform with BAC (Broken Access Control) turned ON - follow these steps to resolve the issue: https://github.com/pegasystems/uplus-wss/wiki/Configuring-the-mashup-for-systems-that-have-BAC-turned-ON
+
+## Can I use a different user for the quicklinks or other mashup rendered in the account page?
+
+While the intend is that all the Mashup should use the same user as the one used to login to the Uplus application, it is possible to override the user passed during the mashup by using extra parameters.
+
+First enter the user name and password in the user settings and make sure that the Mashup is correctly working for this user. Using developer tools, look at how the Mashup div is being initialized. You will see that the username and password are passed as parameters.
+
+For example if the user password is ‘install@123’ for example, the encoded password is aW5zdGFsbEAxMjM=
+
+In the quicklink settings, remove the character = at the end of the password and set the extra parameters like this
+
+`UserIdentifier=wssuser2,Password=aW5zdGFsbEAxMjM`
+
+
+
