@@ -1,6 +1,15 @@
 The Uplus WSS app showcases how to integrate with the Customer Decision Hub application to display real-time offers and send real-time streaming event to the system to track user interaction.
 
+To configure the CDH, go to the settings page and select 'Customer Decision Hub'. Enter the URL and port of the CDH node.
+
+![image](https://user-images.githubusercontent.com/29442140/107713940-4f87df00-6c9a-11eb-8090-483fccd3e269.png)
+
+Note: the port number is optional - If the Uplus app is running from a separate domain (like github), it is required to run the CDH with https and to have a valid certificate otherwise the browser security will prevent the cross-domain HTTP request.
+
+In the CDH node, make sure the web treatments are associated with the offers. Also make sure the placement type is configured to either Hero/Tile in the treatment.
+
 ## Display real-time offers
+
 
 Offers are shown in 4 different places inside the application:
 * home page on desktop
