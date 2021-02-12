@@ -1,7 +1,10 @@
-The Uplus WSS app showcases how to integrate with the Customer Decision Hub application to display real-time offers and send real-time streaming event to the system to track user interaction.
+The Uplus WSS application showcases how to integrate with the Customer Decision Hub platform to display real-time offers and send real-time streaming event to the system to track user interaction.
+
+The CDH provides API endpoints to get the offers from realtime containers. To get more details on real-time containers, the following training and documents are recommended:
+* https://academy.pega.com/topic/real-time-containers/v1
+* https://community.pega.com/knowledgebase/articles/pega-customer-decision-hub-user-guide/85/triggering-real-time-container-container-rest-service
 
 To configure the CDH, go to the settings page and select 'Customer Decision Hub'. Enter the URL and port of the CDH node.
-
 ![image](https://user-images.githubusercontent.com/29442140/107713940-4f87df00-6c9a-11eb-8090-483fccd3e269.png)
 
 Note: the port number is optional - If the Uplus app is running from a separate domain (like github), it is required to run the CDH with https and to have a valid certificate otherwise the browser security will prevent the cross-domain HTTP request.
