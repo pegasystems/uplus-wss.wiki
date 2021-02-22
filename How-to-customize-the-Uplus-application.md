@@ -8,6 +8,8 @@ from [the uplus-wss github release distribution](https://github.com/pegasystems/
 ## Customizing the application
 
 The zip file contains a directory for each industry. Inside each industry folder, apply the following steps to customize the Uplus application:
+- To change the default settings with preloaded configuration, update the file config-settings.js. Note that the default server settings are only used the first time you access the uplus app - If you go to the Settings page and update any settings or upload a new config file, all the configuration will run from your browser (settings are stored in localestorage) - To reset your configuration and use the server side settings, click on 'Reset to default' in the settings page.
+
 - To customize the logo or images, replace the images in the 'img' folder. 
 
 - To change the default color, update the color in the file 'override.css' file located in the 'css' folder
