@@ -1,5 +1,6 @@
 2/22/2021
-* Fix issue with language switch to support more than 2 languages. Before this bug, the switch would toggle between the first 2 languages.
+* Fixed issue with language switch to support more than 2 languages. Before this bug, the switch would toggle between the first 2 languages.
+* Fixed issue with the home hero static offer - the title, msg and link names were not getting localized correctly
 
 1/16/2021
 * Added support for 4 new offer pages for Customer Decision Hub for the retail_bank industry. Other industries could have additional pages too but they are not exposed. New language tokens added for these 4 pages. The offers in the lang file is now an array list.
