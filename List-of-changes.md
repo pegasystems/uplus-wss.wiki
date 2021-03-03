@@ -1,3 +1,6 @@
+3/3/2021
+* Fixes issue where the parameters passed to a deeplink were reused when clicking on navigate back - the change will reset the deeplink state once the Mashup is rendered.
+
 2/22/2021
 * Fixed issue with language switch to support more than 2 languages. Before this bug, the switch would toggle between the first 2 languages.
 * Fixed issue with the home hero static offer - the title, msg and link names were not getting localized correctly
