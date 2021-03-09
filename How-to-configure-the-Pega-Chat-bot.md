@@ -1,3 +1,19 @@
+The Uplus application supports two types of chat implementation:
+- Chat using the Pega Digital Messaging platform - this configuration is supported in 8.5 and higher - This is the default and recommended configuration
+- Chat using Pega Web Mashup - In this configuration, the chat is running inside a Pega Mashup and uses Pega Infinity UI generation. This configuration can be enabled in the settings page by checking the box "Connect using Legacy Web Chat mashup"
+
+Note that the Chat on Pega Web Mashup has currently more functionality than the one using the Digital Messaging platform.
+
+## Chat using the Digital Messaging platform
+
+Once you configure your Chat channel, go to the installation tab to retrieve the code snippet to include in your application
+![image](https://user-images.githubusercontent.com/29442140/110507014-a03dfc80-80cd-11eb-9e53-47fa24dee4ae.png)
+
+Retrieve the ID and url and insert these values into the settings page
+![image](https://user-images.githubusercontent.com/29442140/110506959-974d2b00-80cd-11eb-81f5-209d30f35544.png)
+
+## Chat using Pega Web Mashup
+
 To setup a new Web Chat bot - you can review the following document for more details https://community.pega.com/knowledgebase/articles/pega-customer-service/step-6-configuring-and-deploying-web-chatbot
 
 You can also follow this Pega Academy course https://academy.pega.com/module/configuring-web-chatbot/v2
