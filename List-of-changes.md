@@ -1,5 +1,10 @@
+3/9/2021
+* Fixed issue when using data-isretained to true in a Mashup - When reaching the confirm screen in a quicklink and if the quicklink is configured as a create, we would retain the state and not allow to create a new case - the change made automatically clears out the session if the mashup is a quicklink and reach the confirm screen
+* Added a settings for each Pega Mashup to expose the ability to retain the state of the mashup - the default setting is set to true - the feature can be turned off if you don't want the mashup to persist the state
+* Added support for the new Chat messaging using the Digital Messaging server - this becomes the default configuration - a checkbox is available to use the legacy Pega Mashup based chat.
+
 3/3/2021
-* Fixes issue where the parameters passed to a deeplink were reused when clicking on navigate back - the change will reset the deeplink state once the Mashup is rendered.
+* Fixed issue where the parameters passed to a deeplink were reused when clicking on navigate back - the change will reset the deeplink state once the Mashup is rendered.
 * Added ability to show progress indicator while loading a CDH offer
 
 2/22/2021
