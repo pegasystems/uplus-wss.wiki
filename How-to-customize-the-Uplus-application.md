@@ -47,3 +47,20 @@ In this file you can configure how many services are displayed - just add or rem
 Avoid entering string directly in this file and only use keys - the translation of every key will be in the lang-xx.js file under the i18n folder.
 ![image](https://user-images.githubusercontent.com/29442140/96192673-82041400-0f14-11eb-9be7-a570b8c3b07f.png)
 
+## Changing the recent activity screen
+
+By default the recent activity widget will show a list of transactions as defined in the config-flow.js file - the first event is always set to the 15th of the current month so that the activity is not outdated and dynamic - the remaining events are always set two days apart from each other. The events are configured by settings the value of the keys 'recentactivityXXXX_msg' in the language file. 
+![image](https://user-images.githubusercontent.com/29442140/111828206-55886580-88c1-11eb-9c86-ab758ace2286.png)
+
+It is possible to change this default behavior and instead define a date and cost for the recent activity widget. Edit the config-flow on your local deployment of the Uplus app and add the attribute 'date' and 'cost' - cost should be a decimal value that will be converted to a currency using the locale of the user. 
+
+Here is an example of the changes in the config-flow.js file
+![image](https://user-images.githubusercontent.com/29442140/111828405-a26c3c00-88c1-11eb-94a3-f03b88a31df6.png)
+
+The recent activity will render like this in English US
+![image](https://user-images.githubusercontent.com/29442140/111828436-abf5a400-88c1-11eb-842e-214df89630f7.png)
+
+And like this in French
+![image](https://user-images.githubusercontent.com/29442140/111828451-b1eb8500-88c1-11eb-91f5-f4d41b2ece50.png)
+
+
