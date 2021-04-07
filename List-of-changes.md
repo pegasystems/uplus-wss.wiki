@@ -1,3 +1,7 @@
+4/7/2021
+* Changed main header for government site
+* Do not show the loading indicator for offers if the container is empty or the placement is not configured.
+
 3/17/2021
 * Fixed issue where Co-Browse was not initialized when using the new Digital Messaging server
 
