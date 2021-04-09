@@ -1,3 +1,6 @@
+4/9/2021
+* Fixed an issue where chat bot was not loading when using auto-login and use a todo list - the 2 mashup scripts were loaded in the DOM - added some code in the Chat to prevent loading the mashup script if already loaded.
+
 4/7/2021
 * Changed main header for government site
 * Do not show the loading indicator for offers if the container is empty or the placement is not configured.
