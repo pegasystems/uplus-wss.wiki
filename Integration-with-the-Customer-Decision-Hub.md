@@ -5,9 +5,9 @@ The CDH provides API endpoints to get the offers from realtime containers. To ge
 * https://community.pega.com/knowledgebase/articles/pega-customer-decision-hub-user-guide/85/triggering-real-time-container-container-rest-service
 
 To configure the CDH, go to the settings page and select 'Customer Decision Hub'. Enter the URL and port of the CDH node.
-![image](https://user-images.githubusercontent.com/29442140/107713940-4f87df00-6c9a-11eb-8090-483fccd3e269.png)
+![image](https://user-images.githubusercontent.com/29442140/119663016-fdf60100-bdff-11eb-9ae1-9d171fabe16d.png)
 
-Note: the port number is optional - If the Uplus app is running from a separate domain (like github), it is required to run the CDH with https and to have a valid certificate otherwise the browser security will prevent the cross-domain HTTP request.
+Note: the port number is optional - If the Uplus app is running from a separate domain (like github), it is required to run the CDH with https and to have a valid certificate otherwise the browser security will prevent the cross-domain HTTP request. If you are using Pega 8.5 or higher, it is recommended to use the 'V3' API.
 
 In the CDH node, make sure the web treatments are associated with the offers. Also make sure the placement type is configured to either Hero/Tile in the treatment.
 
