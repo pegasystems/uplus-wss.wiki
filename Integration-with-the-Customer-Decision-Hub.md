@@ -60,7 +60,12 @@ To tweak the functionality if you have your own endpoint, you can edit the JS fi
 
 ## Using ClickStream events
 
-Click streams event requires to use the 'V3' API and Pega Platform CDH 8.6 or higher. To enable click stream, check the checkbox 'Enable Click Stream'.
+Customer Profile Designer is a new data management tool in Pega Customer Decision Hub. This feature allows users to define their customer profile data with aggregate properties and summaries and enables Pega Customer Decision Hub to handle real-time aggregation based on specified logic and a defined stream of source data.
+
+For clickStream to work, Customer Profile Designer Accelerator component is a pre-requisite and can be installed on Pega Marketplace
+https://community.pega.com/marketplace/components/customer-profile-designer-accelerator
+
+Click streams event requires the use of the 'V3' API and Pega CDH version 8.6 or higher. To enable click stream, check the checkbox 'Enable Click Stream'.
 
 click streams provides the ability to send user’s navigation details to the clickstream service in CDH (XCAR Behavioral Data component) to showcase Customer Profile Designer and clickstream summaries.
 
