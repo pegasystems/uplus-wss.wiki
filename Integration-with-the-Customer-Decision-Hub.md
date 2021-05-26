@@ -45,6 +45,10 @@ The action dropdown supports the following options:
 - PopUp => The offer will be opened as a new browser tab using the clickThroughURL parameter
 - TopURL => The offer will be opened in the same document using the clickThroughURL parameter
 
+## Using Enable Capture reponse
+
+The new default RTC setting in CDH has changed in Pega 8.6 from ‘Capture on retrieval’ to ‘Capture by Channel’. This means, by default no impressions are stored, unless the U+ app calls the CaptureReponse endpoint. Depending on the RTC Setting, you will need to check the checkbox 'Enable Capture Response' in the Uplus app to send the capture. The capture will be sent when the offer is visible on the screen
+
 ## Using RTS events
 
 You can enable RTS events by checking the checkbox 'enable Reat-time data streaming
