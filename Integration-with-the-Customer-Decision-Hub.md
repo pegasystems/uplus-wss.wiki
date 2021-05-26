@@ -47,8 +47,35 @@ The action dropdown supports the following options:
 
 ## Using RTS events
 
+You can enable RTS events by checking the checkbox 'enable Reat-time data streaming
 There is no endpoint provided OTB in the Customer Decision Hub that supports these RTS events - you can add a REST endpoint called DigitalActivityStream under the PegaMKTContainer service package.
 
 Currently only FS retail instance has these rules by default.
 
 To tweak the functionality if you have your own endpoint, you can edit the JS file called 'realtimecontainer.js' present under the js folder and modify the function sendRTSEvent. This function will receive the customerID and the item object which has a category and a name.
+
+## Using ClickStream events
+
+Click streams event requires to use the 'V3' API and Pega Platform CDH 8.6 or higher. To enable click stream, check the checkbox 'Enable Click Stream'.
+
+click streams provides the ability to send user’s navigation details to the clickstream service in CDH (XCAR Behavioral Data component) to showcase Customer Profile Designer and clickstream summaries.
+
+2 types of events are being sent:
+
+### 'Device' event
+![image](https://user-images.githubusercontent.com/29442140/119659105-d8ff8f00-bdfb-11eb-8c07-5320d2140cfc.png)
+
+### 'PageView' event
+![image](https://user-images.githubusercontent.com/29442140/119659171-ecaaf580-bdfb-11eb-83b1-4d73d8e837e2.png)
+![image](https://user-images.githubusercontent.com/29442140/119659247-fcc2d500-bdfb-11eb-860a-39bcdf3a738a.png)
+
+Note: the following aggregators do not apply to UPlus
+* Account Overview Page
+* Help Page
+* Branch Locator Page
+* Churn Page
+* Mortgage Page
+* Interest Level
+
+Here is the endpoint for Clickstream
+![image](https://user-images.githubusercontent.com/29442140/119659415-224fde80-bdfc-11eb-9961-0615f505413e.png)
