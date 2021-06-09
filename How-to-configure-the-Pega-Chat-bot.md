@@ -1,8 +1,6 @@
 The Uplus application supports two types of chat implementation:
 - Chat using the Pega Digital Messaging platform - this configuration is supported in 8.5 and higher - This is the default and recommended configuration
-- Chat using Pega Web Mashup - In this configuration, the chat is running inside a Pega Mashup and uses Pega Infinity UI generation. This configuration can be enabled in the settings page by checking the box "Connect using Legacy Web Chat mashup"
-
-Note that the Chat on Pega Web Mashup has currently more functionality than the one using the Digital Messaging platform.
+- Chat using Pega Web Mashup - In this configuration, the chat is running inside a Pega Mashup and uses Pega Infinity UI generation. This configuration can be enabled on the settings page by checking the box "Connect using Legacy Web Chat mashup"
 
 ## Chat using the Digital Messaging platform
 
@@ -11,6 +9,15 @@ Once you configure your Chat channel, go to the installation tab to retrieve the
 
 Retrieve the ID and url and insert these values into the settings page
 ![image](https://user-images.githubusercontent.com/29442140/110506959-974d2b00-80cd-11eb-81f5-209d30f35544.png)
+
+The Digital Messaging server allows to pass additional tags to the context data - see  https://community.pega.com/knowledgebase/articles/pega-customer-service-implementation-guide/86/context-data-web-messaging
+
+![image](https://user-images.githubusercontent.com/29442140/121287884-6e952700-c8b0-11eb-8d34-68f5380eed86.png)
+
+in order to pass these tags to the DMM, looks for the textarea under the Users tab of the Settings page. The tags are passed as a comma-separated list of tag=value,tag1=value1. When the chat is initialized, the PegaChatTags object will be set with those settings 
+
+![image](https://user-images.githubusercontent.com/29442140/121288073-c764bf80-c8b0-11eb-8b1a-4053a3710a54.png)
+
 
 ## Chat using Pega Web Mashup
 
