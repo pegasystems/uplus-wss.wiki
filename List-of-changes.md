@@ -2,6 +2,9 @@
 * Updated the Mashup web component to the latest version compatible with DX API v2 in Pega 8.6
 * Updated branding to use custom CSS variables (brand color and interactive color) - the theming can be changed under the General tab on the Settings page.
 
+5/28/2021
+* Added the ability to set additional tags to the context data of the Digital Messaging server - see  https://community.pega.com/knowledgebase/articles/pega-customer-service-implementation-guide/86/context-data-web-messaging - these tags are added in the Users settings using a comma-separated list
+
 4/9/2021
 * Fixed an issue where chatbot was not loading when using auto-login and use a todo list - the 2 mashup scripts were loaded in the DOM - added some code in the Chat to prevent loading the mashup script is already loaded.
 
