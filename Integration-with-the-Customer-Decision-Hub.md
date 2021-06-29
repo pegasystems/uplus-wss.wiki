@@ -71,8 +71,8 @@ click streams provides the ability to send user’s navigation details to the cl
 
 2 types of events are being sent:
 
-### 'Device' event
-![image](https://user-images.githubusercontent.com/29442140/119659105-d8ff8f00-bdfb-11eb-8c07-5320d2140cfc.png)
+### 'Access' event
+![image](https://user-images.githubusercontent.com/29442140/123833976-eb765800-d8d4-11eb-8fde-09f8a400b28c.png)
 
 ### 'PageView' event
 ![image](https://user-images.githubusercontent.com/29442140/119659171-ecaaf580-bdfb-11eb-83b1-4d73d8e837e2.png)
