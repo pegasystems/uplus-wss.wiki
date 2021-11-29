@@ -66,5 +66,13 @@ In the quicklink settings, remove the character = at the end of the password and
 
 `UserIdentifier=wssuser2,Password=aW5zdGFsbEAxMjM`
 
+## The height of the iframe is not correctly set and I am seeing a scrollbar
 
+ Make sure that you have correctly set the host url of the Uplus app in the application rule under the security tab (Mashup). If you use the  console of your browser and check of the value of the global variable 'strDomainsWhiteList' inside the iframe (not in the top document), it should list all the urls as a comma separated list
 
+If this is correctly set - inspect how the iframe is generated - there should be an 'onresize' attribute on the body class of the harness - the function doHarnessResize() is called every-time an Ajax request is made and the screen is updated - you should also see some inline style set on the iframe with a fixed pixel height.
+
+![image](https://user-images.githubusercontent.com/29442140/143941493-ee02b145-c7a5-4ed5-828d-0c5c26ea8590.png)
+
+If your harness does not have the onresize="doHarnessResize()" attribute, make sure that the harness is set as a 'workarea' harness under the Advanced tab - you can also do a saveAs of the Data-Portal!pyToDoList harness provided in the Theme-Clarity layer - this todo list can be used to show the worklist using the Clarity Theme.
+![image](https://user-images.githubusercontent.com/29442140/143941923-1b9a02a1-af3a-4a5c-a5a1-a74d893f04ec.png)
