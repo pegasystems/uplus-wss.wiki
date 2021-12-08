@@ -1,3 +1,6 @@
+10/8/2021
+* Fix a bug where the 'learn more' button in an offer would not navigate to a new page and open the offer on a mobile phone
+
 6/8/2021
 * Updated the Mashup web component to the latest version compatible with DX API v2 in Pega 8.6
 * Updated branding to use custom CSS variables (brand color and interactive color) - the theming can be changed under the General tab on the Settings page.
