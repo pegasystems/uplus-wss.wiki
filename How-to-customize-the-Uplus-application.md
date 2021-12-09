@@ -5,7 +5,7 @@ Because the Uplus application is running as a single page application (SPA), it 
 To customize the Uplus application, 
 
 1. download the latest war file uplus-wss-<version>.war
-from [the uplus-wss github release distribution](https://github.com/pegasystems/uplus-wss/releases). 
+from [the uplus-wss github release distribution](https://github.com/pegasystems/uplus-wss/releases) or if you want to get the latest version of the code, download the source file and copy the contents of the 'docs' folder to the uplus folder and skip to step #5 below)
 2. copy the war file in the ‘webapps’ folder
 ![image](https://user-images.githubusercontent.com/29442140/110794451-c5ed1200-8243-11eb-99fa-6ea5c57b00c2.png)
 3. unzip the war file - it should create a uplus-wss_1.3.1 folder
