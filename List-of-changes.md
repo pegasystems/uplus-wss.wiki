@@ -1,3 +1,6 @@
+3/10/2022
+* Improve support for extra offers with CDH - the pages for retail_bank did not correctly support the offers from the CDH (offer1.html, offer2.html...) - Fix page to call the container endpoint when changing the offer page, fix the previous and current page parameter, expose additional settings in the CDH to use a different containerName for each offer.
+
 10/8/2021
 * Fix a bug where the 'learn more' button in an offer would not navigate to a new page and open the offer on a mobile phone
 
