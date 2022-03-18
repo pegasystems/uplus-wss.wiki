@@ -1,3 +1,6 @@
+3/17/2022
+* Major refactoring of the app - The app is now upgraded to use Vue 3 instead of 2 - the bundle generated in 'docs' is now smaller and the same JS files are used for all industries. The app also no longer works as a PWA app and does not use the service worker. These changes should be transparent from a deployment and functionality standpoint but if you have done some customization, you might want to be careful - if you want to use the older version (before the refactoring) you can download the war file here https://github.com/pegasystems/uplus-wss/releases/tag/1.4.0 
+
 3/10/2022
 * Improve support for extra offers with CDH - the pages for retail_bank did not correctly support the offers from the CDH (offer1.html, offer2.html...) - Fix page to call the container endpoint when changing the offer page, fix the previous and current page parameter, expose additional settings in the CDH to use a different containerName for each offer.
 
