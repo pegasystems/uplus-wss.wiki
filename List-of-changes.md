@@ -1,6 +1,6 @@
 7/7/2022
 * Added support for appID for the CDH when using v3 protocol and CDH is configured in Multi-app (Pega 8.8 or higher)
-* Added support for recent activity to be rendered as mashup - if url is not configured will default to the harcoded recent activity
+* Added support for recent activity to be rendered as mashup - if url is not configured will default to the hardcoded recent activity
 * Added support for show Attachment when using the mashup web component using the DX API (v1 or v2) - the settings is global to all the mashups. 
   
 3/17/2022
