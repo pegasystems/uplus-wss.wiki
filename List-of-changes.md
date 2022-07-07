@@ -1,3 +1,8 @@
+7/7/2022
+* Added support for appID for the CDH when using v3 protocol and CDH is configured in Multi-app (Pega 8.8 or higher)
+* Added support for recent activity to be rendered as mashup - if url is not configured will default to the harcoded recent activity
+* Added support for show Attachment when using the mashup web component using the DX API (v1 or v2) - the settings is global to all the mashups. 
+  
 3/17/2022
 * Major refactoring of the app - The app is now upgraded to use Vue 3 instead of 2 - the bundle generated in 'docs' is now smaller and the same JS files are used for all industries. The app also no longer works as a PWA app and does not use the service worker. These changes should be transparent from a deployment and functionality standpoint but if you have done some customization, you might want to be careful - if you want to use the older version (before the refactoring) you can download the war file here https://github.com/pegasystems/uplus-wss/releases/tag/1.4.0 
 
