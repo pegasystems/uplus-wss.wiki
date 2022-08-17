@@ -26,3 +26,15 @@ the dataView allows to show any Data page and render the data in a tabular forma
 - noresults - text to show if no data found
 - params - array of objects to pass as parameter to the DP
 - fields - array of objects to show the columns in the table - the table is rendered in the order of this array - each field is indicated by a name (propertyname), a label (show in the heading of the table) - if the property name is called 'pzInsKey', automatically a button will be rendered instead of the key - the button caption will be set using the 'action' prop - clicking on the button will open the assignment
+
+
+Note: if the params needs to be more dynamic and pass the user that is logged in, set the value of the parameters to '##USERID''. in this case, the Pega UserID that is currently logged in will be passed as parameter
+
+# Setting the label for the attachment component
+
+When using the pxAttachment component, the button label is not sent by the DX API 
+![image](https://user-images.githubusercontent.com/29442140/185116964-da3ff6f9-e78b-44b9-891d-df289450eac2.png)
+
+To set the label of the button when using the DX API v1 mashup web component, set the attribute 'LABEL' as custom DX attribute
+![image](https://user-images.githubusercontent.com/29442140/185117025-b437c186-5e99-4155-8b04-90b5e49beb42.png)
+
