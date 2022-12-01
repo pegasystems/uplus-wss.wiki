@@ -67,4 +67,11 @@ The recent activity will render like this in English US
 And like this in French
 ![image](https://user-images.githubusercontent.com/29442140/111828451-b1eb8500-88c1-11eb-91f5-f4d41b2ece50.png)
 
+# Deploying on nginx server
+
+The Uplus app ships a web.xml in the WEB-INF folder that is used to configured the redirect handling when using Tomcat. If you are using nginx, you need to configure the server to correctly handle 404 error so that on browser refresh, the url is correctly routed to the right page. To do so, copy the file '404.html' present in the 'docs' folder of the Uplus app into the root folder of your nginx server and configure the server config file to use this 404.html file using the following changes
+
+![image](https://user-images.githubusercontent.com/29442140/205071692-c9c6cce6-d412-40f0-9902-72c7e619582d.png)
+
+For more details - see https://www.cyberciti.biz/faq/howto-nginx-customizing-404-403-error-page/
 
