@@ -14,7 +14,7 @@ from [the uplus-wss github release distribution](https://github.com/pegasystems/
 5. rename the folder to your preference - for example 'uplus'
 6. change the content of the folders for customization - each industry has its own folder
 
-## Deploying Uplus on Kubernetes
+# Deploying Uplus on Kubernetes
 
 Uplus can be deployed on a Kubernetes using a docker image. Use 'docker pull richardmarsot/uplus-wss' to download the image
 
