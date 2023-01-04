@@ -1,3 +1,9 @@
+1/3/2023
+* Added support for hide assignment header in pega web embed UI with Constellation UI
+
+12/1/2022
+* Added support for built-in offers - since the micro-sites functionality is deprecated in the CDH, uplus now allows to support built-in offers where the details of the offer will be rendered automatically by the uplus application including the accept/reject offer action.
+
 7/7/2022
 * Added support for appID for the CDH when using v3 protocol and CDH is configured in Multi-app (Pega 8.8 or higher)
 * Added support for recent activity to be rendered as mashup - if url is not configured will default to the hardcoded recent activity
