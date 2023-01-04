@@ -1,6 +1,9 @@
-Uplus allows to render cases and the worklist using the DX API (v1 and v2). 
-v1 should use basic auth - this is how the 'api' service package is configured by default - there should not be any need to change this
-v2 should use oauth - this is how the 'application' service package is configured by default 
+Uplus allows to render cases and the worklist using the DX API (v1 and v2) using the mashup web component
+
+![image](https://user-images.githubusercontent.com/29442140/210561985-2fda1cf5-0903-46f9-a0ea-c4a9802786b3.png)
+
+* v1 should use basic auth - this is how the 'api' service package is configured by default - there should not be any need to change this
+* v2 should use oauth - this is how the 'application' service package is configured by default 
 
 Here are some tips on how to get started:
 1/ never change the authentication scheme of the 'application' service package
