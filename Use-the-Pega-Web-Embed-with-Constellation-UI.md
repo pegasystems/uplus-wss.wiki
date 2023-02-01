@@ -21,7 +21,10 @@ The fields you set in the startingFields attribute must be exposed in AllowedSta
 Here is an example passing 3 fields
 ![image](https://user-images.githubusercontent.com/29442140/216086472-357685f4-3778-4cbc-a78c-92c6070a7f1f.png)
 
+When the case is created - the form is prepopulated with the values
+![image](https://user-images.githubusercontent.com/29442140/216086783-f2641360-f43d-48f8-85a8-d884b562b357.png)
 
+You can use this approach to set a property to indicate if the case was created with Pega Web Embed and use this as condition for changing the UI.
 
 
 # Hiding assignment header
