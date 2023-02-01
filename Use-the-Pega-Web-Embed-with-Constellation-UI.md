@@ -22,7 +22,7 @@ Here is an example passing 3 fields
 ![image](https://user-images.githubusercontent.com/29442140/216086472-357685f4-3778-4cbc-a78c-92c6070a7f1f.png)
 
 Make sure that the props are listed in AllowedFields DT
-![image](https://user-images.githubusercontent.com/29442140/216087487-0aca9c00-a9d8-4e8f-9f12-21a4ed394cc2.png)
+![image](https://user-images.githubusercontent.com/29442140/216087774-aca5631f-313d-4b04-8623-05d019d3ccfb.png)
 
 When the case is created - the form is prepopulated with the values
 ![image](https://user-images.githubusercontent.com/29442140/216086783-f2641360-f43d-48f8-85a8-d884b562b357.png)
