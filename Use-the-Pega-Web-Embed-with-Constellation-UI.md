@@ -14,9 +14,9 @@ In each mashup - you will also need to provide the application name (same as app
 
 # Passing data during initialization
 
-It is possible to set init data when creating a case with Pega Web Embed - This is only for the create use case, not for the open case or open assignment use case - The init data are passed to the web component through the startFields parameters - see [Documentation](https://docs-previous.pega.com/user-experience-cosmos-react/87/attributes-web-embed)
+It is possible to set init data when creating a case with Pega Web Embed - This is only for the create use case, not for the open case or open assignment use case - The init data are passed to the web component through the '**startingFields**' parameter - see [Documentation](https://docs-previous.pega.com/user-experience-cosmos-react/87/attributes-web-embed)
 
-The fields you set in the startingFields attribute must be exposed in AllowedStartingFields. For more information, see [Adding fields while creating cases in DX API v2](https://docs-previous.pega.com/pega-digital-experience-dx-api-overview/87/adding-fields-while-creating-cases-dx-api-v2).
+The fields you set in the startingFields attribute must be exposed in the DT **AllowedStartingFields**. For more information, see [Adding fields while creating cases in DX API v2](https://docs-previous.pega.com/pega-digital-experience-dx-api-overview/87/adding-fields-while-creating-cases-dx-api-v2).
 
 Here is an example passing 3 fields
 ![image](https://user-images.githubusercontent.com/29442140/216086472-357685f4-3778-4cbc-a78c-92c6070a7f1f.png)
@@ -29,6 +29,9 @@ When the case is created - the form is prepopulated with the values
 
 You can use this approach to set a property to indicate if the case was created with Pega Web Embed and use this as condition for changing the UI.
 
+Note: the parameter 'startingFields' is not visible as attribute to pega-embed tag - to see if the values are correctly passed - you can use dev tools and get the value on the element directly
+<img width="516" alt="image" src="https://user-images.githubusercontent.com/29442140/216108007-428eeb37-29df-4b30-ac44-8a30ff580c21.png">
+ 
 
 # Hiding assignment header
 
