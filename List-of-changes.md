@@ -1,3 +1,6 @@
+4/14/2023
+* Added support for showing a single offer for the account even if the CDH is configured to returned multiple Tiles
+
 1/3/2023
 * Added support for hide assignment header in pega web embed UI with Constellation UI
 
