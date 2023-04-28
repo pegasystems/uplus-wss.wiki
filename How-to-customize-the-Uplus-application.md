@@ -42,14 +42,31 @@ Add a new file called web.xml inside the webapps/uplusapp/WEB-INF folder with th
 ![image](https://user-images.githubusercontent.com/29442140/97442605-69c2ca80-1900-11eb-8dc6-fab8aa597412.png)
 
 
-# Changing the overview screen
-- To change the account overview screen, edit the file 'config-flow.js' located in the 'js' folder
+# Changing the account screen
+- To change the account screen, edit the file 'config-flow.js' located in the 'js' folder
 
-In this file you can configure how many services are displayed - just add or remove the json objects in the accountpicker array.
+In this file you can configure the account picker which is used to display how many services are displayed - just add or remove the json objects in the accountpicker array.
 ![image](https://user-images.githubusercontent.com/29442140/96192601-55e89300-0f14-11eb-9648-117432c13e02.png)
 
 Avoid entering string directly in this file and only use keys - the translation of every key will be in the lang-xx.js file under the i18n folder.
 ![image](https://user-images.githubusercontent.com/29442140/96192673-82041400-0f14-11eb-9be7-a570b8c3b07f.png)
+
+You can also add more items to this list - note that title is the only required attribute - icon, id and desc are optional - the items will be presented on a 3x3 grid - Here is an example when adding more items:
+
+![image](https://user-images.githubusercontent.com/29442140/235235299-4954cb50-3099-4d9e-a70f-e79eaa8fbb5d.png)
+
+add the localization keys
+![image](https://user-images.githubusercontent.com/29442140/235235260-af16f852-ad14-48a5-92b2-8a26feeb0f77.png)
+
+using a little bit of override CSS you could hide the border around each card and create one around the account-picker group
+
+![image](https://user-images.githubusercontent.com/29442140/235235425-738a104e-e76a-4205-8bbe-67d2a377342f.png)
+
+# Setting links on the top level menu
+
+The Top level menus is configured to show more offers - see retail_bank example - it is possible to set an href attribute to this object - in this case, the href will be used to navigate - this can be used to open a quicklink
+
+![image](https://user-images.githubusercontent.com/29442140/235235725-27efb8bc-fa90-46b6-a3eb-74303d3af96e.png)
 
 # Changing the recent activity screen
 
