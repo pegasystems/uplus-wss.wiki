@@ -1,3 +1,8 @@
+4/28/2023
+* Fix account picker to add more than 3 cards - use grid template with 3 rows - allow to hide icon
+* Add account details for extra info - can be turned on/off in settings - off for all industry by default except retail_bank
+* Add 'url' parameter support in 'menuitems' - can be used to point to a real url or to a quicklink using deeplinking 
+
 4/14/2023
 * Added support for showing a single offer for the account even if the CDH is configured to returned multiple Tiles
 
