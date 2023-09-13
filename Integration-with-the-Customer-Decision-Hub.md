@@ -87,7 +87,7 @@ Note: the following aggregators do not apply to UPlus
 * Interest Level
 
 **Important Note:** The ClickStream endpoints have changed on September 2023 - Uplus v1 has been updated to use the new endpoint is 1.6.2 (https://github.com/pegasystems/uplus-wss/releases/tag/1.6.2) and the old endpoint is no longer supported - the new endpoint url is structured as https://xxxxxxxxxxxxxx/prweb/api/BehavioralData/01.01/Insert and the payload is the following:
-{
+`{
 "PageLocation" : "[www.pega.com](https://www.pega.com/)",
 "EventType" : "PageView",
 "DeviceType" : "PC",
@@ -96,4 +96,5 @@ Note: the following aggregators do not apply to UPlus
 "PageType" : "Card",
 "CustomerID" : "14",
 "CookieID" : "p-1"
-}
+}`
+
