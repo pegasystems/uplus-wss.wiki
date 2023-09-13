@@ -86,5 +86,14 @@ Note: the following aggregators do not apply to UPlus
 * Mortgage Page
 * Interest Level
 
-Here is the endpoint for Clickstream
-![image](https://user-images.githubusercontent.com/29442140/119659415-224fde80-bdfc-11eb-9961-0615f505413e.png)
+**Important Note:** The ClickStream endpoints have changed on September 2023 - Uplus v1 has been updated to use the new endpoint is 1.6.2 (https://github.com/pegasystems/uplus-wss/releases/tag/1.6.2) and the old endpoint is no longer supported - the new endpoint url is structured as https://xxxxxxxxxxxxxx/prweb/api/BehavioralData/01.01/Insert and the payload is the following:
+{
+"PageLocation" : "[www.pega.com](https://www.pega.com/)",
+"EventType" : "PageView",
+"DeviceType" : "PC",
+"EventTimestamp" : "20230504T064951.305 GMT",
+"PageViewActiveTime" : "60",
+"PageType" : "Card",
+"CustomerID" : "14",
+"CookieID" : "p-1"
+}
