@@ -108,9 +108,17 @@ Uplus supports 2 types of offers:
 - Built-in: The Basic offer is always returned - the clickThroughURL returned in the offer is not used
 - Mashup: The clickThroughURL returned by the offer is used to determine what type of offer template should be presented
 
+Important Note: using the Mashup option and the built-in offer requires to run the CDH AND the Uplus application on the same system
+
 There are 2 types of templates:
-- Basic
-- Detailled
+- Basic - to load this offer, set the ClickThroughURL to starts with '**/Basic**'
+- Detailed - to load this offer, set the ClickThroughURL to starts with '**/Detailed**'
 
 ![Screenshot 2023-09-13 at 7 58 31 AM](https://github.com/pegasystems/uplus-wss/assets/29442140/79817a3b-0fae-46ae-8762-a1d79a9dd4cc)
+
+If the Detailed offer is selected, some custom attributes can be passed and added to the template
+![image](https://github.com/pegasystems/uplus-wss/assets/29442140/5712dae7-39d2-40c7-bcbc-1792adfd892d)
+
+The label of the custom attribute can be localized – like the ones shipped OOB. If the attribute is called ‘OfferValue’ – you need to create a property offer_builtin_OfferValue in the lang file to pick up the localized value – if the value is not present, the label of the attribute will be shown
+![image](https://github.com/pegasystems/uplus-wss/assets/29442140/6291a53e-1221-452a-be42-b4911521f94f)
 
