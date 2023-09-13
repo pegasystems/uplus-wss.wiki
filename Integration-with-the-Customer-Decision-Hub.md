@@ -41,7 +41,8 @@ If the placement comes back as empty for the offer, it will be automatically add
 Only the home page on desktop supports the Hero placement.
 
 The action dropdown supports the following options:
-- Mashup => The offer will open the clickThrough url inside an iframe - this setup is usually used to render the offer inside a Pega Mashup
+- Mashup => The offer will either open the clickThrough url inside an iframe using micro-sites (usually renders the offer as Pega Mashup) or using a Built-in offer - note that Microsites are now deprecated and it is recommended to configure the CDH using built-in offer (see chapter below)
+- BuiltIn => The offer is using the built-in functionality inside Uplus - Only the Basic offer is used - To switch automatically between different types of template (Detailed vs Basic) - use the Mashup configuration and return the expected URL
 - PopUp => The offer will be opened as a new browser tab using the clickThroughURL parameter
 - TopURL => The offer will be opened in the same document using the clickThroughURL parameter
 
@@ -87,14 +88,29 @@ Note: the following aggregators do not apply to UPlus
 * Interest Level
 
 **Important Note:** The ClickStream endpoints have changed on September 2023 - Uplus v1 has been updated to use the new endpoint is 1.6.2 (https://github.com/pegasystems/uplus-wss/releases/tag/1.6.2) and the old endpoint is no longer supported - the new endpoint url is structured as https://xxxxxxxxxxxxxx/prweb/api/BehavioralData/01.01/Insert and the payload is the following:
-`{
-"PageLocation" : "[www.pega.com](https://www.pega.com/)",
-"EventType" : "PageView",
-"DeviceType" : "PC",
-"EventTimestamp" : "20230504T064951.305 GMT",
-"PageViewActiveTime" : "60",
-"PageType" : "Card",
-"CustomerID" : "14",
-"CookieID" : "p-1"
-}`
+`
+ {
+ "PageLocation" : "[www.pega.com](https://www.pega.com/)",
+ "EventType" : "PageView",
+ "DeviceType" : "PC",
+ "EventTimestamp" : "20230504T064951.305 GMT",
+ "PageViewActiveTime" : "60",
+ "PageType" : "Card",
+ "CustomerID" : "14",
+ "CookieID" : "p-1"
+ }
+`
+## Using Built-in offers
+
+Built-in offers is a new feature added to Uplus in Dec 2022 that allows to render an offer using the built-in UI - this new functionality is used to address the fact that micro-sites are now deprecated and we recommend the main web application that calls the Container API to actually render the offer using the meta data provided by the API
+
+Uplus supports 2 types of offers:
+- Built-in: The Basic offer is always returned - the clickThroughURL returned in the offer is not used
+- Mashup: The clickThroughURL returned by the offer is used to determine what type of offer template should be presented
+
+There are 2 types of templates:
+- Basic
+- Detailled
+
+![Screenshot 2023-09-13 at 7 58 31 AM](https://github.com/pegasystems/uplus-wss/assets/29442140/79817a3b-0fae-46ae-8762-a1d79a9dd4cc)
 
