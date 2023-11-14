@@ -41,7 +41,13 @@ You can add several quicklinks defined in your applications using the settings p
 
 `index.html?pega_userid=foo&quicklinkclass=Work-Test&param1=value1&param2=value2`
 
-**Nte** It is possible to hide a quicklink from the account page by going to the 'Quick Links' page under Settings and checking the checkbox 'Hide from account page' to hide it from the account. The quicklink can still be accessed through the shortcut url using index.html?pega_userid=foo&quicklinkclass=Work-Test
+**Note** It is possible to hide a quicklink from the account page by going to the 'Quick Links' page under Settings and checking the checkbox 'Hide from account page' to hide it from the account. The quicklink can still be accessed through the shortcut url using index.html?pega_userid=foo&quicklinkclass=Work-Test
+
+## Home hero action
+
+to directly access the home hero action, add the homeHeroAction param to the url - for example:
+
+`index.html?homeHeroAction=1&param1=value1`
 
 # Identify if a deep link is used
 
