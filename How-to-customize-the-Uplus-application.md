@@ -94,20 +94,24 @@ For more details - see https://www.cyberciti.biz/faq/howto-nginx-customizing-404
 
 # Changing the image of the home page to render like a hero banner
 
-You can override the override.css file located in the industry folder - For example to restore the retail_bank look and feel, you 
-can use the following CSS:
+You can override the override.css file located in the industry folder - For example to restore the retail_bank look and feel to the v1 uplus app, you can use the following CSS:
 
-`div.hero-main {`
-  `background: url(https://pegawss.web.app/retail_bank/img/hero-1.jpg);`
-  `background-position: 50% 64%;`
-  `background-repeat: no-repeat;`
-  `background-size: cover;`
-  `height: 700px;`
-  `margin-bottom: 14px;`
-`}`
+`
+div.hero-main {
+  background: url(https://pegawss.web.app/retail_bank/img/hero-1.jpg);
+  background-position: 50% 64%;
+  background-repeat: no-repeat;
+  background-size: cover;
+  height: 700px;
+  margin-bottom: 14px;
+}
 
-`.hero-heading>h1.hero {`
-  `color:#FFF;`
-`}`
-
+.hero-heading>h1.hero {
+  color:#FFF;
+}
+`
+here is a snapshot of the css file
 <img width="651" alt="image" src="https://github.com/pegasystems/uplus-wss/assets/29442140/20a39b28-0d11-43ac-a7ae-fcc210403319">
+
+You will get the following home page
+<img width="1707" alt="image" src="https://github.com/pegasystems/uplus-wss/assets/29442140/3b8a5a57-d31d-40e2-8505-63cb906b7cf0">
