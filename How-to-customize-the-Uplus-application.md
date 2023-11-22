@@ -92,3 +92,22 @@ The Uplus app ships a web.xml in the WEB-INF folder that is used to configured t
 
 For more details - see https://www.cyberciti.biz/faq/howto-nginx-customizing-404-403-error-page/
 
+# Changing the image of the home page to render like a hero banner
+
+You can override the override.css file located in the industry folder - For example to restore the retail_bank look and feel, you 
+can use the following CSS:
+
+`div.hero-main {`
+  `background: url(https://pegawss.web.app/retail_bank/img/hero-1.jpg);`
+  `background-position: 50% 64%;`
+  `background-repeat: no-repeat;`
+  `background-size: cover;`
+  `height: 700px;`
+  `margin-bottom: 14px;`
+`}`
+
+`.hero-heading>h1.hero {`
+  `color:#FFF;`
+`}`
+
+<img width="651" alt="image" src="https://github.com/pegasystems/uplus-wss/assets/29442140/20a39b28-0d11-43ac-a7ae-fcc210403319">
