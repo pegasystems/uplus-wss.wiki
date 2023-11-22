@@ -114,4 +114,4 @@ here is a snapshot of the css file
 <img width="651" alt="image" src="https://github.com/pegasystems/uplus-wss/assets/29442140/20a39b28-0d11-43ac-a7ae-fcc210403319">
 
 You will get the following home page
-<img width="1707" alt="image" src="https://github.com/pegasystems/uplus-wss/assets/29442140/3b8a5a57-d31d-40e2-8505-63cb906b7cf0">
+<img width="1536" alt="image" src="https://github.com/pegasystems/uplus-wss/assets/29442140/3d51a741-a38f-4d71-a067-c737109fcfdb">
