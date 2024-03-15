@@ -2,6 +2,18 @@ Uplus allows to render cases using the Pega Web Embed UI and Constellation UI
 
 ![image](https://user-images.githubusercontent.com/29442140/210564072-19b1bfd7-ca74-47b0-b0a2-9e1d223c1092.png)
 
+# Pre-Requisite
+
+Before configuring Web-Embed, make sure that 
+
+1/ 3rd party cookies are enabled in your browser
+2/ Make sure that pop up for the Pega platform URL is not blocked
+3/ Same Site settings is set to None in Dev studio - under Configure->System->Settings->Cross-Site Request Forgery
+
+![image](https://github.com/pegasystems/uplus-wss/assets/29442140/953b0184-fdb0-4f66-a477-7bf05dd7cc8c)
+
+If the web-embed takes time to load, check the console.log of your browser for more details - Also check the url bar in your browser, to confirm that pop up are enabled and 3rd party are not blocked by checking the different icons
+
 # Configuration
 
 In App Studio, create a new Web Embed Channel
