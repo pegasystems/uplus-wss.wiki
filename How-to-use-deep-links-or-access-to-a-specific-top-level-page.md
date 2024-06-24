@@ -37,9 +37,11 @@ You can add several quicklinks defined in your applications using the settings p
 
 `index.html?pega_userid=foo&quicklinkclass=Work-Test`
 
-**Note** It is possible to pass extra parameter to the quicklink that will be sent directly to the Mashup as extra params. The extra params are passed as is to the Mashup iframe. For example
+**Note** It is possible to pass extra parameter to the quicklink that will be sent directly to the Pega Web Mashup as extra params. The extra params are passed as is to the Mashup iframe. For example
 
 `index.html?pega_userid=foo&quicklinkclass=Work-Test&param1=value1&param2=value2`
+
+This approach is NOT supported with Constellation and Web-Embed.
 
 **Note** It is possible to hide a quicklink from the account page by going to the 'Quick Links' page under Settings and checking the checkbox 'Hide from account page' to hide it from the account. The quicklink can still be accessed through the shortcut url using index.html?pega_userid=foo&quicklinkclass=Work-Test
 
@@ -51,4 +53,6 @@ to directly access the home hero action, add the homeHeroAction param to the url
 
 # Identify if a deep link is used
 
-The parameter 'isDeepLink=true' when using a deep link like 'index.html?pega_userid=test&quicklinkclass=foo' is automatically sent as true for all Mashup configuration sent for the session; that includes the todo list or any quicklinks. The parameter is not sent when the user is not logged in through a deeplink. The deeplink state is reset on logout.
+The parameter 'isDeepLink=true' when using a deep link like 'index.html?pega_userid=test&quicklinkclass=foo' is automatically sent as true for all Pega Web Mashup configuration sent for the session; that includes the todo list or any quicklinks. The parameter is not sent when the user is not logged in through a deeplink. The deeplink state is reset on logout.
+
+This approach is NOT supported with Constellation and Web-Embed.
