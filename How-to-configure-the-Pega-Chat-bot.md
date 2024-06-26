@@ -27,9 +27,9 @@ Custom events allows a user to listen for events that are received from the chat
 2. Click on the event to configure the details:
 ![image](https://github.com/pegasystems/uplus-wss/assets/29442140/6472eab9-9de1-41df-9d15-f1e39c7d18c3)
 
-3. On the U+ Website, go to Settings > Messaging and Co-Browse and navigate to the custom events section. Edit an existing event or add a new event and fill in the following information:
-- Event Name: The name of the event defined in the custom event shape in pega
-- Event Action: The action to take on the website when the event is received. ‘Click element’ will click on the page element. ‘Highlight Element’ will add a highlight animation to the element
-- Element to select: The text contained in the element you’d Event action to occur on. E.g. ‘Log in’ or ‘Checking & Savings’
-- Send Event Acknowledgement: If ‘wait for response’ is configured on the event conversation shape, an event acknowledgement will need to be sent after the event is received to proceed with the conversation. Additional, when this option is selected you’ll need to select when the acknowledgement is sent (e.g. after login success)
+3. On the U+ Website, go to **Settings > Messaging and Co-Browse** and navigate to the custom events section. Edit an existing event or add a new event and fill in the following information:
+- **Event Name**: The name of the event defined in the custom event shape in pega
+- **Event Action**: The action to take on the website when the event is received. ‘**Click element**’ will click on the page element. ‘**Highlight Element**’ will add a highlight animation to the element
+- **Element to select**: The text contained in the element you’d Event action to occur on. E.g. ‘Log in’ or ‘Checking & Savings’
+- **Send Event Acknowledgement**: If ‘wait for response’ is configured on the event conversation shape, an event acknowledgement will need to be sent after the event is received to proceed with the conversation. Additional, when this option is selected you’ll need to select when the acknowledgement is sent (e.g. after login success)
 ![image](https://github.com/pegasystems/uplus-wss/assets/29442140/ca2a8370-9e21-42dc-a032-7f4a7c1eb4c9)
