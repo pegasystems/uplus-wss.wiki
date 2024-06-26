@@ -1,6 +1,6 @@
 The Uplus application supports two types of chat implementation:
 - Chat using the Pega Digital Messaging platform - this configuration is supported in 8.5 and higher - This is the default and recommended configuration
-- Chat using Pega Web Mashup - In this configuration, the chat is running inside a Pega Mashup and uses Pega Infinity UI generation. This configuration can be enabled on the settings page by checking the box "Connect using Legacy Web Chat mashup"
+- Chat using Pega Web Mashup - this configuration is no longer supported and documented
 
 ## Chat using the Digital Messaging platform
 
@@ -18,36 +18,18 @@ in order to pass these tags to the DMM, looks for the textarea under the Users t
 
 ![image](https://user-images.githubusercontent.com/29442140/121288073-c764bf80-c8b0-11eb-8b1a-4053a3710a54.png)
 
+## Using Custom Conversation Events
+Custom events allows a user to listen for events that are received from the chat widget and take action on the event in their website. Custom events can be used to navigate a user to specific pages or anchors, launch the login modal, or highlight elements within a page.
+ 
+1. To implement a custom event, first open a conversation flow in Pega. On the canvas, add a new ‘Custom Event’ shape.
+![image](https://github.com/pegasystems/uplus-wss/assets/29442140/d08e70ae-4a28-474a-8382-4ed70143cb91)
 
-## Chat using Pega Web Mashup
+2. Click on the event to configure the details:
+![image](https://github.com/pegasystems/uplus-wss/assets/29442140/6472eab9-9de1-41df-9d15-f1e39c7d18c3)
 
-To setup a new Web Chat bot - you can review the following document for more details https://community.pega.com/knowledgebase/articles/pega-customer-service/step-6-configuring-and-deploying-web-chatbot
-
-You can also follow this Pega Academy course https://academy.pega.com/module/configuring-web-chatbot/v2
-
-1/ When logged in as the application built on CSSelfService, create a new channel interface of type 'Web Chatbot'. Enter a name for the Web Chatbot interface and configure the template operator to use in the 'Connection' tab. Save the channel interface
-
-<img width="153" alt="Screen Shot 2020-03-23 at 4 38 34 PM" src="https://user-images.githubusercontent.com/29442140/77361019-dbacb300-6d24-11ea-82d4-a6798b390026.png">
-
-3/ **If using Pega 8.4 or below**, 
-
-   use the **Self-service configuration portal** (WebChatConfigurationPortal) to create a new configuration. Make sure to point the channel interface you created
-
-<img width="1053" alt="Screen Shot 2020-03-23 at 5 08 24 PM" src="https://user-images.githubusercontent.com/29442140/77363449-229ca780-6d29-11ea-9204-48515bc6126d.png">
-
-  - Click the download button to download the zip file to test if the chatbot is working.
-
-  - Open the PegaHelper.js - you will find the application name and the botID
-
-<img width="1042" alt="Screen Shot 2020-03-23 at 5 13 58 PM" src="https://user-images.githubusercontent.com/29442140/77364073-372d6f80-6d2a-11ea-81fb-60813c923189.png">
-
-<img width="1234" alt="Screen Shot 2020-03-23 at 5 14 43 PM" src="https://user-images.githubusercontent.com/29442140/77364140-51ffe400-6d2a-11ea-841b-4ce0681b9608.png">
-  
-  - the config name is the name of the channel interface and the url is the 'Pega Application URL'
-
-4/ If using **Pega 8.5** or higher, go to the Mashup tab in the interface channel and click on the 'Generate' button to generate a mashup configuration
-
-<img width="1080" alt="Screen Shot 2020-03-23 at 4 36 26 PM" src="https://user-images.githubusercontent.com/29442140/77364364-aefb9a00-6d2a-11ea-8087-db0460b92deb.png">
-
-5/ The url, config name (channel interface name), application name and bot id can all be mapped to the screen above
-<img width="1263" alt="Screen Shot 2020-03-23 at 4 37 18 PM" src="https://user-images.githubusercontent.com/29442140/77361036-e2d3c100-6d24-11ea-9058-eedca1bdf8dd.png">
+3. On the U+ Website, go to Settings > Messaging and Co-Browse and navigate to the custom events section. Edit an existing event or add a new event and fill in the following information:
+- Event Name: The name of the event defined in the custom event shape in pega
+- Event Action: The action to take on the website when the event is received. ‘Click element’ will click on the page element. ‘Highlight Element’ will add a highlight animation to the element
+- Element to select: The text contained in the element you’d Event action to occur on. E.g. ‘Log in’ or ‘Checking & Savings’
+- Send Event Acknowledgement: If ‘wait for response’ is configured on the event conversation shape, an event acknowledgement will need to be sent after the event is received to proceed with the conversation. Additional, when this option is selected you’ll need to select when the acknowledgement is sent (e.g. after login success)
+![image](https://github.com/pegasystems/uplus-wss/assets/29442140/ca2a8370-9e21-42dc-a032-7f4a7c1eb4c9)
