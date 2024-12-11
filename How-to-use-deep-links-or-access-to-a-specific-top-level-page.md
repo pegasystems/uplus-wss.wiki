@@ -37,6 +37,11 @@ You can add several quicklinks defined in your applications using the settings p
 
 `index.html?pega_userid=foo&quicklinkclass=Work-Test`
 
+instead of quicklinkclass - you can also use quicklinkid that will be the quicklink index (starting from 0) and pass quickLinkActionparam that will be the parameter to the action. This will work for Web-Embed only.
+
+For example to open an assignment in web-embed, you can do
+`index.html?pega_userid=marsr&quicklinkid=1&quickLinkActionparam=ASSIGN-WORKLIST%20OK5NFJ-COMPUTER-WORK%20U-21104!DEVELOP_FLOW`
+
 **Note** It is possible to pass extra parameter to the quicklink that will be sent directly to the Pega Web Mashup as extra params. The extra params are passed as is to the Mashup iframe. For example
 
 `index.html?pega_userid=foo&quicklinkclass=Work-Test&param1=value1&param2=value2`
